@@ -1,0 +1,67 @@
+[
+  {
+    "question": "Di sản thừa kế bao gồm:",
+    "choices": [
+      "Tài sản riêng của thừa kế",
+      "Tài sản riêng của người chết",
+      "Tài sản chung của vợ chồng",
+      "Tài sản riêng của con"
+    ],
+    "correct_letter": "A",
+    "raw": "Câu hỏi: Di sản thừa kế bao gồm:\nA. Tài sản riêng của thừa kế\nB. Tài sản riêng của người chết\nC. Tài sản chung của vợ chồng\nD. Tài sản riêng của con\nĐáp án đúng: A",
+    "answer": "Tài sản riêng của thừa kế",
+    "context": "Di sản thừa kế là tài sản riêng của thừa kế và phần tài sản chung bên trong tài sản chung (12)"
+  },
+  {
+    "question": "Cơ chế phân chia tài sản trong thừa kế theo pháp luật hiện nay là:",
+    "choices": [
+      "Chia đôi, chia thừa kế",
+      "Chia 3 phần",
+      "Chia 2 phần",
+      "Chia 4 phần"
+    ],
+    "correct_letter": "A",
+    "raw": "Câu hỏi: Cơ chế phân chia tài sản trong thừa kế theo pháp luật hiện nay là:\nA. Chia đôi, chia thừa kế\nB. Chia 3 phần\nC. Chia 2 phần\nD. Chia 4 phần\nĐáp án đúng: A",
+    "answer": "Chia đôi, chia thừa kế",
+    "context": "(Chia đôi tài sản chung, sau đó chia thừa kế theo di sản thừa kế)."
+  },
+  {
+    "question": "Theo quy định của Bộ luật Dân sự, ai là người thừa kế khi không có di chúc?",
+    "choices": [
+      "Con",
+      "Cha",
+      "Mẹ",
+      "Chú"
+    ],
+    "correct_letter": "A",
+    "raw": "Câu hỏi: Theo quy định của Bộ luật Dân sự, ai là người thừa kế khi không có di chúc?\nA. Con\nB. Cha\nC. Mẹ\nD. Chú\nĐáp án đúng: A",
+    "answer": "Con",
+    "context": "Vào thời điểm mở thừa kế, các phần tử dưới đây được nhận thừa kế"
+  },
+  {
+    "question": "Ai là người thừa kế khi cha mẹ chết?",
+    "choices": [
+      "Con đẻ",
+      "Con nuôi",
+      "Con riêng",
+      "Con riêng"
+    ],
+    "correct_letter": "A",
+    "raw": "Câu hỏi: Ai là người thừa kế khi cha mẹ chết?\nA. Con đẻ\nB. Con nuôi\nC. Con riêng\nD. Con riêng\nĐáp án đúng: A",
+    "answer": "Con đẻ",
+    "context": "+ Người thừa kế là người còn sống (hoặc đã thành thai trước khi người chia thừa kế chết, được sinh ra hơn 24 giờ) vào thời điểm mở thừa kế."
+  },
+  {
+    "question": "Hồ Chí Minh sinh ra vào lúc mấy giờ?",
+    "choices": [
+      "4 giờ sáng",
+      "5 giờ sáng",
+      "4 giờ chiều",
+      "10 giờ đêm"
+    ],
+    "correct_letter": "A",
+    "raw": "Câu hỏi: Hồ Chí Minh sinh ra vào lúc mấy giờ?\nA. 4 giờ sáng\nB. 5 giờ sáng\nC. 4 giờ chiều\nD. 10 giờ đêm\nĐáp án đúng: A",
+    "answer": "4 giờ sáng",
+    "context": "[sinh ra hơn 24 giờ = có khai sinh khai tử]"
+  }
+]

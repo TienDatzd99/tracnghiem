@@ -127,57 +127,60 @@ class MCQGeneratorApp:
             adapter_file = adapter_dir / "adapter_model.safetensors"
 
             if adapter_file.exists():
-                self.log("Bước 2: Dùng LoRA model để sinh câu hỏi chất lượng cao...")
-                contexts = extract_contexts_from_text(text, n_questions * 3)
-                if not contexts:
-                    raise ValueError("Không tách được ngữ cảnh hợp lệ từ văn bản đầu vào.")
+                try:
+                    self.log("Bước 2: Dùng LoRA model để sinh câu hỏi chất lượng cao...")
+                    contexts = extract_contexts_from_text(text, n_questions * 3)
+                    if not contexts:
+                        raise ValueError("Không tách được ngữ cảnh hợp lệ từ văn bản đầu vào.")
 
-                tokenizer, model = load_lora_generator(
-                    base_model="unsloth/llama-3-8b-Instruct-bnb-4bit",
-                    adapter=str(adapter_dir),
-                )
-                raw_items = generate_items_from_contexts(
-                    contexts=contexts,
-                    count=n_questions,
-                    tokenizer=tokenizer,
-                    model=model,
-                    max_new_tokens=220,
-                    temperature=0.35,
-                    top_p=0.9,
-                )
-
-                qa_items = []
-                for i, item in enumerate(raw_items, start=1):
-                    qa_items.append(
-                        {
-                            "id": i,
-                            "question": item["question"],
-                            "answer": item["answer"],
-                            "choices": item["choices"],
-                            "correct_letter": item["correct_letter"],
-                            "context": item.get("context", ""),
-                        }
+                    tokenizer, model = load_lora_generator(
+                        base_model="unsloth/llama-3-8b-Instruct-bnb-4bit",
+                        adapter=str(adapter_dir),
+                    )
+                    raw_items = generate_items_from_contexts(
+                        contexts=contexts,
+                        count=n_questions,
+                        tokenizer=tokenizer,
+                        model=model,
+                        max_new_tokens=220,
+                        temperature=0.35,
+                        top_p=0.9,
                     )
 
-                if not qa_items:
-                    raise ValueError("LoRA model không tạo được câu hỏi hợp lệ từ văn bản này.")
+                    qa_items = []
+                    for i, item in enumerate(raw_items, start=1):
+                        qa_items.append(
+                            {
+                                "id": i,
+                                "question": item["question"],
+                                "answer": item["answer"],
+                                "choices": item["choices"],
+                                "correct_letter": item["correct_letter"],
+                                "context": item.get("context", ""),
+                            }
+                        )
 
-                out_dir = self.base_dir / "generated_output"
-                qf, af, jf = save_outputs(out_dir, qa_items)
+                    if not qa_items:
+                        self.log("LoRA chưa tạo được câu hỏi hợp lệ, chuyển sang pipeline dự phòng...")
+                    else:
+                        out_dir = self.base_dir / "generated_output"
+                        qf, af, jf = save_outputs(out_dir, qa_items)
 
-                self.log("\nHoàn tất bằng LoRA!")
-                self.log(f"Số câu đã tạo: {len(qa_items)}")
-                self.log(f"File câu hỏi: {qf}")
-                self.log(f"File đáp án : {af}")
-                self.log(f"File JSON   : {jf}")
+                        self.log("\nHoàn tất bằng LoRA!")
+                        self.log(f"Số câu đã tạo: {len(qa_items)}")
+                        self.log(f"File câu hỏi: {qf}")
+                        self.log(f"File đáp án : {af}")
+                        self.log(f"File JSON   : {jf}")
 
-                messagebox.showinfo(
-                    "Thành công",
-                    f"Đã tạo {len(qa_items)} câu hỏi (LoRA).\n\n"
-                    f"Questions: {qf}\n"
-                    f"Answers: {af}",
-                )
-                return
+                        messagebox.showinfo(
+                            "Thành công",
+                            f"Đã tạo {len(qa_items)} câu hỏi (LoRA).\n\n"
+                            f"Questions: {qf}\n"
+                            f"Answers: {af}",
+                        )
+                        return
+                except Exception as lora_exc:
+                    self.log(f"LoRA lỗi ({lora_exc}), chuyển sang pipeline dự phòng...")
 
             self.log("Không tìm thấy LoRA adapter, fallback sang pipeline cũ...")
             self.log("Đang tải model...")

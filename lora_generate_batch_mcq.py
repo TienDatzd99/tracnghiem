@@ -23,14 +23,45 @@ def parse_mcq_block(text: str) -> Dict:
     answer_letter = ""
 
     for ln in lines:
-        if ln.lower().startswith("câu hỏi:"):
+        lower_ln = ln.lower()
+        if lower_ln.startswith("câu hỏi:") or lower_ln.startswith("question:"):
             question = ln.split(":", 1)[1].strip()
-        elif re.match(r"^[A-D][\.|\)]\s+", ln):
-            choices.append(re.sub(r"^[A-D][\.|\)]\s+", "", ln).strip())
-        elif ln.lower().startswith("đáp án đúng"):
-            m = re.search(r"([A-D])", ln.upper())
+        elif re.match(r"^[A-Da-d][\.|\)]\s+", ln):
+            choices.append(re.sub(r"^[A-Da-d][\.|\)]\s+", "", ln).strip())
+        elif lower_ln.startswith("đáp án đúng") or lower_ln.startswith("đáp án") or lower_ln.startswith("answer"):
+            m = re.search(r"\b([A-D])\b", ln.upper())
             if m:
                 answer_letter = m.group(1)
+
+    if not question:
+        for ln in lines:
+            if ln.endswith("?") and len(ln) >= 10:
+                question = ln
+                break
+
+    if len(choices) < 4:
+        letter_map = {}
+        for ln in lines:
+            m = re.match(r"^([A-Da-d])[\.|\)]\s+(.+)$", ln)
+            if m:
+                letter_map[m.group(1).upper()] = m.group(2).strip()
+        if all(k in letter_map for k in ["A", "B", "C", "D"]):
+            choices = [letter_map["A"], letter_map["B"], letter_map["C"], letter_map["D"]]
+
+    if not answer_letter and choices:
+        answer_prefixes = (
+            "đáp án đúng",
+            "đáp án",
+            "answer",
+        )
+        for ln in lines:
+            if ln.lower().startswith(answer_prefixes):
+                for idx, c in enumerate(choices):
+                    if c and c.lower() in ln.lower():
+                        answer_letter = chr(ord("A") + idx)
+                        break
+                if answer_letter:
+                    break
 
     return {
         "question": question,
@@ -58,7 +89,8 @@ def load_contexts(path: Path, limit: int) -> List[str]:
 
 
 def extract_contexts_from_text(text: str, limit: int) -> List[str]:
-    lines = [" ".join(x.split()).strip() for x in str(text).splitlines()]
+    raw = str(text).replace("\r", "\n")
+    lines = [" ".join(x.split()).strip() for x in raw.splitlines()]
     contexts: List[str] = []
     seen = set()
     for line in lines:
@@ -71,27 +103,69 @@ def extract_contexts_from_text(text: str, limit: int) -> List[str]:
         contexts.append(line)
         if len(contexts) >= limit:
             break
+
+    if len(contexts) < max(3, limit // 3):
+        blob = " ".join(lines).strip()
+        sentences = re.split(r"(?<=[.!?;])\s+", blob)
+        for sent in sentences:
+            s = " ".join(sent.split()).strip()
+            if len(s) < 40:
+                continue
+            key = s.lower()
+            if key in seen:
+                continue
+            seen.add(key)
+            contexts.append(s)
+            if len(contexts) >= limit:
+                break
+
+    if len(contexts) < max(3, limit // 3):
+        words = " ".join(lines).split()
+        step = 70
+        for i in range(0, len(words), step):
+            chunk = " ".join(words[i : i + step]).strip()
+            if len(chunk) < 60:
+                continue
+            key = chunk.lower()
+            if key in seen:
+                continue
+            seen.add(key)
+            contexts.append(chunk)
+            if len(contexts) >= limit:
+                break
+
     return contexts
 
 
 def load_lora_generator(base_model: str, adapter: str):
-    bnb_config = BitsAndBytesConfig(
-        load_in_4bit=True,
-        bnb_4bit_quant_type="nf4",
-        bnb_4bit_compute_dtype=torch.float16,
-        bnb_4bit_use_double_quant=True,
-    )
-
     tokenizer = AutoTokenizer.from_pretrained(base_model, use_fast=True)
     if tokenizer.pad_token is None:
         tokenizer.pad_token = tokenizer.eos_token
 
-    base_model_obj = AutoModelForCausalLM.from_pretrained(
-        base_model,
-        quantization_config=bnb_config,
-        torch_dtype=torch.float16,
-        device_map="auto",
-    )
+    def _load_model(cpu_offload: bool):
+        bnb_config = BitsAndBytesConfig(
+            load_in_4bit=True,
+            bnb_4bit_quant_type="nf4",
+            bnb_4bit_compute_dtype=torch.float16,
+            bnb_4bit_use_double_quant=True,
+            llm_int8_enable_fp32_cpu_offload=cpu_offload,
+        )
+        return AutoModelForCausalLM.from_pretrained(
+            base_model,
+            quantization_config=bnb_config,
+            torch_dtype=torch.float16,
+            device_map="auto",
+        )
+
+    try:
+        base_model_obj = _load_model(cpu_offload=False)
+    except ValueError as exc:
+        msg = str(exc).lower()
+        if "dispatched on the cpu or the disk" in msg or "enough gpu ram" in msg:
+            base_model_obj = _load_model(cpu_offload=True)
+        else:
+            raise
+
     model = PeftModel.from_pretrained(base_model_obj, adapter)
     model.eval()
     return tokenizer, model
