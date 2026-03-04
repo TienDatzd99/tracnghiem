@@ -1,0 +1,231 @@
+{
+  "subject": "Information Theory",
+  "description": "Bộ câu hỏi trắc nghiệm Lý thuyết thông tin và Mã hóa chuẩn hóa theo cấu trúc chuyên nghiệp",
+  "quiz_data": [
+    {
+      "context": "Claude Shannon, cha đẻ của lý thuyết thông tin, đã đề xuất đơn vị đo lường thông tin cơ bản dựa trên hệ nhị phân.",
+      "question": "Đơn vị đo lượng tin theo Shannon là:",
+      "answer": "Bit",
+      "choices": ["Byte", "Bit", "Volt", "Hertz"],
+      "question_type": "multiple_choice"
+    },
+    {
+      "context": "Entropy là giá trị kỳ vọng (trung bình) của lượng tin riêng từ các biến cố của nguồn tin.",
+      "question": "Công thức entropy của nguồn rời rạc là:",
+      "answer": "H(X) = -\\sum p(x) \\log_2 p(x)",
+      "choices": [
+        "H(X) = \\sum p(x)",
+        "H(X) = -\\sum p(x) \\log_2 p(x)",
+        "H(X) = \\sum x^2",
+        "H(X) = \\log x"
+      ],
+      "question_type": "multiple_choice"
+    },
+    {
+      "context": "Độ bất ngờ của nguồn tin là lớn nhất khi tất cả các ký hiệu có khả năng xuất hiện như nhau.",
+      "question": "Entropy đạt cực đại khi:",
+      "answer": "Phân bố đều",
+      "choices": ["Xác suất bằng 0", "Phân bố đều", "Một biến cố chắc chắn", "Không phụ thuộc xác suất"],
+      "question_type": "multiple_choice"
+    },
+    {
+      "context": "Nếu một biến cố chắc chắn xảy ra, nó không mang lại thông tin mới nào cho người nhận.",
+      "question": "Nếu một biến cố có xác suất 1 thì entropy bằng:",
+      "answer": "0",
+      "choices": ["1", "∞", "0", "-1"],
+      "question_type": "multiple_choice"
+    },
+    {
+      "context": "Lượng tin riêng tỷ lệ nghịch với xác suất xuất hiện của biến cố đó.",
+      "question": "Lượng tin riêng của biến cố có xác suất p là:",
+      "answer": "-\\log_2 p",
+      "choices": ["\\log_2 p", "-\\log_2 p", "p^2", "1/p"],
+      "question_type": "multiple_choice"
+    },
+    {
+      "context": "Thông tin tương hỗ đại diện cho sự giảm bớt độ bất định của một biến ngẫu nhiên khi biết biến ngẫu nhiên kia.",
+      "question": "Thông tin tương hỗ I(X;Y) đo:",
+      "answer": "Lượng thông tin chung giữa X và Y",
+      "choices": ["Độ dài mã", "Lượng thông tin chung giữa X và Y", "Công suất kệnh", "Tốc độ bit"],
+      "question_type": "multiple_choice"
+    },
+    {
+      "context": "Khi hai nguồn tin không có mối liên hệ nào, biết tin từ nguồn này không giúp ích gì cho việc đoán nguồn kia.",
+      "question": "Nếu X và Y độc lập thì:",
+      "answer": "I(X;Y) = 0",
+      "choices": ["I(X;Y) = H(X)", "I(X;Y) = 0", "I(X;Y) = 1", "I(X;Y) = H(Y)"],
+      "question_type": "multiple_choice"
+    },
+    {
+      "context": "Entropy là một đại lượng không âm, đo lường mức độ hỗn loạn hoặc bất định.",
+      "question": "Entropy có điều kiện H(X|Y) luôn:",
+      "answer": "≥ 0",
+      "choices": ["≥ 0", "≤ 0", "= 1", "Âm"],
+      "question_type": "multiple_choice"
+    },
+    {
+      "context": "Entropy đồng thời của hệ thống bằng entropy của một thành phần cộng với entropy có điều kiện của thành phần còn lại.",
+      "question": "H(X,Y) bằng:",
+      "answer": "H(X) + H(Y|X)",
+      "choices": ["H(X) + H(Y)", "H(X) + H(Y|X)", "H(X|Y)", "I(X;Y)"],
+      "question_type": "multiple_choice"
+    },
+    {
+      "context": "Thông tin tương hỗ có thể được tính bằng cách lấy entropy nguồn trừ đi nhiễu (entropy có điều kiện).",
+      "question": "Công thức I(X;Y) đúng là:",
+      "answer": "H(X) - H(X|Y)",
+      "choices": ["H(X) + H(Y)", "H(X) - H(X|Y)", "H(X|Y) - H(Y)", "H(X,Y)"],
+      "question_type": "multiple_choice"
+    },
+    {
+      "context": "Channel Capacity là giới hạn trên của tốc độ truyền tin mà tại đó thông tin có thể được truyền đi với lỗi nhỏ tùy ý.",
+      "question": "Công suất kênh (Channel Capacity) ký hiệu là:",
+      "answer": "C",
+      "choices": ["H", "I", "C", "R"],
+      "question_type": "multiple_choice"
+    },
+    {
+      "context": "Công suất kênh là giá trị tối đa của thông tin tương hỗ qua tất cả các phân bố xác suất đầu vào.",
+      "question": "Công suất kênh được định nghĩa là:",
+      "answer": "Max I(X;Y)",
+      "choices": ["Max I(X;Y)", "Min H(X)", "Max H(Y|X)", "Min I(X;Y)"],
+      "question_type": "multiple_choice"
+    },
+    {
+      "context": "Định lý Shannon-Hartley xác định tốc độ truyền tin tối đa trên kênh có băng thông B và nhiễu trắng Gaussian.",
+      "question": "Công thức Shannon cho kênh Gaussian:",
+      "answer": "C = B \\log_2(1 + S/N)",
+      "choices": [
+        "C = B \\log_2(1 + S/N)",
+        "C = S/N",
+        "C = \\log S",
+        "C = B/S"
+      ],
+      "question_type": "multiple_choice"
+    },
+    {
+      "context": "Công suất kênh tỷ lệ nghịch với mức độ nhiễu trong môi trường truyền dẫn.",
+      "question": "Khi nhiễu tăng thì công suất kênh:",
+      "answer": "Giảm",
+      "choices": ["Tăng", "Không đổi", "Giảm", "Âm"],
+      "question_type": "multiple_choice"
+    },
+    {
+      "context": "Nếu tín hiệu bị nhiễu hoàn toàn lấn át, không có thông tin hữu ích nào có thể được truyền đi.",
+      "question": "Nếu S/N → 0 thì C →",
+      "answer": "0",
+      "choices": ["∞", "0", "1", "-1"],
+      "question_type": "multiple_choice"
+    },
+    {
+      "context": "Mã hóa Huffman gán từ mã ngắn cho ký hiệu có xác suất cao và từ mã dài cho ký hiệu xác suất thấp.",
+      "question": "Mã Huffman là mã:",
+      "answer": "Tối ưu tiền tố",
+      "choices": ["Cố định độ dài", "Tối ưu tiền tố", "Ngẫu nhiên", "Mã vòng"],
+      "question_type": "multiple_choice"
+    },
+    {
+      "context": "Đặc tính tiền tố đảm bảo rằng không có từ mã nào bị nhầm lẫn là phần đầu của một từ mã khác khi giải mã.",
+      "question": "Mã tiền tố có đặc điểm:",
+      "answer": "Từ mã này không là tiền tố của từ mã khác",
+      "choices": [
+        "Từ mã này không là tiền tố của từ mã khác",
+        "Tất cả dài bằng nhau",
+        "Có kiểm tra lỗi",
+        "Có chu kỳ"
+      ],
+      "question_type": "multiple_choice"
+    },
+    {
+      "context": "Theo định lý mã hóa nguồn, độ dài trung bình của từ mã không bao giờ nhỏ hơn entropy của nguồn.",
+      "question": "Độ dài trung bình của mã tối ưu:",
+      "answer": "≥ Entropy",
+      "choices": ["≥ Entropy", "≤ Entropy", "= 0", "Không liên quan entropy"],
+      "question_type": "multiple_choice"
+    },
+    {
+      "context": "Nén dữ liệu có thể đạt tới giới hạn lý thuyết là giá trị entropy của nguồn tin đó.",
+      "question": "Định lý mã hóa nguồn Shannon phát biểu rằng:",
+      "answer": "Có thể nén đến gần entropy",
+      "choices": ["Có thể nén đến gần entropy", "Không thể nén", "Nén vô hạn", "Entropy luôn bằng 0"],
+      "question_type": "multiple_choice"
+    },
+    {
+      "context": "Khi mọi ký hiệu đều quan trọng như nhau, việc sử dụng các độ dài khác nhau không mang lại hiệu quả nén.",
+      "question": "Mã cố định độ dài phù hợp khi:",
+      "answer": "Xác suất đều nhau",
+      "choices": ["Xác suất đều nhau", "Xác suất khác nhau", "Có nhiễu", "Không có nguồn"],
+      "question_type": "multiple_choice"
+    },
+    {
+      "context": "Khoảng cách Hamming tính số vị trí mà tại đó các bit tương ứng của hai chuỗi là khác nhau.",
+      "question": "Khoảng cách Hamming dùng để:",
+      "answer": "Đo khác biệt giữa hai chuỗi bit",
+      "choices": ["Đo độ dài", "Đo khác biệt giữa hai chuỗi bit", "Đo entropy", "Đo công suất"],
+      "question_type": "multiple_choice"
+    },
+    {
+      "context": "Kiểm tra chẵn lẻ là phương pháp đơn giản nhất để xác định xem có lỗi xảy ra trong quá trình truyền hay không.",
+      "question": "Mã kiểm tra chẵn lẻ (Parity) giúp:",
+      "answer": "Phát hiện lỗi",
+      "choices": ["Nén dữ liệu", "Phát hiện lỗi", "Tăng entropy", "Giảm nhiễu"],
+      "question_type": "multiple_choice"
+    },
+    {
+      "context": "Mã Hamming(7,4) là một ví dụ điển hình có khả năng tự động sửa lỗi đơn.",
+      "question": "Mã Hamming có khả năng:",
+      "answer": "Phát hiện và sửa 1 lỗi bit",
+      "choices": ["Phát hiện và sửa 1 lỗi bit", "Nén tối ưu", "Loại nhiễu", "Tăng S/N"],
+      "question_type": "multiple_choice"
+    },
+    {
+      "context": "Nếu tốc độ truyền nhỏ hơn công suất kênh, tồn tại một hệ thống mã hóa cho phép truyền tin với xác suất lỗi tiến về 0.",
+      "question": "Định lý mã hóa kênh Shannon nói rằng:",
+      "answer": "Truy truyền tin không lỗi nếu R < C",
+      "choices": ["Truyền tin không lỗi nếu R < C", "Luôn lỗi", "Không có giới hạn", "C = 0"],
+      "question_type": "multiple_choice"
+    },
+    {
+      "context": "Tốc độ mã thể hiện tỷ lệ giữa số bit thông tin thực tế trên tổng số bit truyền đi (bao gồm cả bit dư thừa).",
+      "question": "Tốc độ mã R được tính bằng:",
+      "answer": "k/n",
+      "choices": ["k/n", "n/k", "S/N", "log n"],
+      "question_type": "multiple_choice"
+    },
+    {
+      "context": "Divergence Kullback-Leibler (DKL) đo lường mức độ khác biệt giữa hai phân bố xác suất P và Q.",
+      "question": "DKL(P||Q) luôn:",
+      "answer": "≥ 0",
+      "choices": ["Âm", "≥ 0", "= 0 với mọi P,Q", "≤ 0"],
+      "question_type": "multiple_choice"
+    },
+    {
+      "context": "Khoảng cách tương đối giữa hai phân bố bằng 0 chỉ khi hai phân bố đó hoàn toàn giống nhau.",
+      "question": "DKL(P||Q) = 0 khi:",
+      "answer": "P = Q",
+      "choices": ["P ≠ Q", "P = Q", "Q = 0", "P = 0"],
+      "question_type": "multiple_choice"
+    },
+    {
+      "context": "Đối với nguồn tin nhị phân (0 và 1), độ bất định lớn nhất khi khả năng xảy ra của 0 và 1 là ngang nhau.",
+      "question": "Entropy cực đại của biến nhị phân đạt khi p =",
+      "answer": "0.5",
+      "choices": ["0", "1", "0.5", "2"],
+      "question_type": "multiple_choice"
+    },
+    {
+      "context": "Tốc độ thông tin của nguồn đo lượng tin trung bình được tạo ra trong một đơn vị thời gian.",
+      "question": "Tốc độ thông tin của nguồn được tính bằng:",
+      "answer": "Entropy / thời gian",
+      "choices": ["Entropy / thời gian", "S/N", "log n", "n²"],
+      "question_type": "multiple_choice"
+    },
+    {
+      "context": "Với n ký hiệu đồng xác suất, entropy được tính bằng $\\log_2(n)$. Với $n=8$, kết quả là $\\log_2(8)=3$.",
+      "question": "Nếu nguồn có 8 ký hiệu đồng xác suất thì entropy bằng:",
+      "answer": "3 bit",
+      "choices": ["2 bit", "3 bit", "8 bit", "1 bit"],
+      "question_type": "multiple_choice"
+    }
+  ]
+}

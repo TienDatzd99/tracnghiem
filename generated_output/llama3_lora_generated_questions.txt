@@ -1,0 +1,120 @@
+Câu 1: Nhà nước là công cụ thống trị của giai cấp nào?
+  A. Tư sản
+  B. Công nhân
+  C. Chủ nô
+  D. Nông dân
+
+Câu 2: Nhà nước có đặc điểm nào sau đây?
+  A. Chịu trách nhiệm trước pháp luật
+  B. Lãnh thổ và dân cư
+  C. Chia sẻ quyền lực
+  D. Chịu trách nhiệm trước dân tộc
+
+Câu 3: Ai là chủ thể của quyền lực nhà nước trong Nhà nước XHCN?
+  A. Nhà nước
+  B. Công dân
+  C. Tư nhân
+  D. Tư bản
+
+Câu 4: Hình thức chính thể bao gồm:
+  A. Hình thức chính thể và hình thức tổ chức
+  B. Hình thức chính thể và hình thức hoạt động
+  C. Hình thức chính thể và hình thức phân chia quyền lực
+  D. Hình thức chính thể và hình thức quản lý
+
+Câu 5: Nhà nước đơn nhất có đặc điểm:
+  A. Có nhiều hệ thống pháp luật
+  B. Có nhiều cơ quan quyền lực
+  C. Chỉ có một hệ thống pháp luật và một hệ thống cơ quan quyền lực thống nhất
+  D. Không có cơ quan quyền lực
+
+Câu 6: Hình thức chính thể mà trong đó Tổng thống là người đứng đầu Nhà nước và Chính phủ là:
+  A. Đơn nhất
+  B. Đa hình thức
+  C. Cộng hòa Tổng thống
+  D. Quân chủ lập hiến
+
+Câu 7: Hình thức chính thể của Nhà nước Cộng hòa xã hội chủ nghĩa Việt Nam là:
+  A. Quân chủ
+  B. Cộng hòa dân chủ nhân dân
+  C. Quân chủ lập hiến
+  D. Quân chủ thần quyền
+
+Câu 8: Hiến pháp nước Cộng hòa xã hội chủ nghĩa Việt Nam quy định:
+  A. Nước Cộng hòa xã hội chủ nghĩa Việt Nam là một nước độc lập, có chủ quyền, thống nhất và toàn vẹn lãnh thổ
+  B. Nước Cộng hòa xã hội chủ nghĩa Việt Nam là một nước thuộc về Liên bang châu Á
+  C. Nước Cộng hòa xã hội chủ nghĩa Việt Nam là một nước thuộc về Liên minh châu Âu
+  D. Nước Cộng hòa xã hội chủ nghĩa Việt Nam là một nước thuộc về Liên minh châu Á-Thái Bình Dương
+
+Câu 9: Cơ quan đại diện cho ý chí và nguyện vọng của nhân dân là:
+  A. Quốc hội
+  B. Chính phủ
+  C. Hội đồng nhân dân
+  D. Mặt trận thống nhất
+
+Câu 10: Cơ quan thường trực của Quốc hội là:
+  A. Chính phủ
+  B. Ủy ban Thường vụ Quốc hội
+  C. Quốc hội
+  D. Bộ trưởng
+
+Câu 11: Cơ quan ngang Bộ là:
+  A. Bộ
+  B. Bộ và các cơ quan ngang Bộ
+  C. Cơ quan thuộc Chính phủ
+  D. Bộ trưởng
+
+Câu 12: Cơ quan nào có thẩm quyền quyết định thành lập, giải thể, nhập, chia, điều chỉnh địa giới hành chính tỉnh, thành phố trực thuộc trung ương?
+  A. Quốc hội
+  B. Chính phủ
+  C. Bộ trưởng Bộ Nội vụ
+  D. Chủ tịch nước
+
+Câu 13: Cơ quan nào có thẩm quyền quyết định đại xá?
+  A. Quốc hội
+  B. Chính phủ
+  C. Chủ tịch nước
+  D. Bộ Công an
+
+Câu 14: Đặc điểm riêng biệt của pháp luật so với đạo đức và tôn giáo là:
+  A. Tính bắt buộc
+  B. Tính phổ biến
+  C. Tính ngắn gọn
+  D. Tính khắt khe
+
+Câu 15: Đơn vị đo lường thông tin cơ bản theo Claude Shannon là:
+  A. Bit
+  B. Byte
+  C. Kilobyte
+  D. Megabyte
+
+Câu 16: Entropy là:
+  A. Lượng tin riêng của biến cố
+  B. Lượng tin riêng của nguồn
+  C. Lượng tin riêng của biến cố khi biết biến cố khác
+  D. Lượng tin riêng của nguồn khi biết biến cố khác
+
+Câu 17: Độ bất ngờ của nguồn tin đạt cực đại khi:
+  A. I(X) = 0
+  B. I(X) = 1
+  C. I(X) = ∞
+  D. I(X) = -1
+
+Câu 18: Nếu biến cố A chắc chắn xảy ra, thì:
+  A. H(I|A) = 0
+  B. H(I|A) = 1
+  C. H(I|A) = ∞
+  D. H(I|A) = -1
+
+Câu 19: Entropy của biến cố có xác suất p là:
+  A. -log(p)
+  B. log(p)
+  C. p
+  D. 1/p
+
+Câu 20: Mutual information giữa hai biến cố X và Y đo:
+  A. Entropy của X
+  B. Entropy của Y
+  C. I(X;Y) ≥ 0
+  D. Entropy của X và Y
+

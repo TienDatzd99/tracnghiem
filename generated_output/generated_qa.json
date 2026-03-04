@@ -1,0 +1,132 @@
+[
+  {
+    "id": 1,
+    "question": "Theo đoạn văn, nhận định nào đúng về 'Di sản thừa kế là tài sản riêng của thừa kế và'?",
+    "answer": "tài sản riêng của thừa kế và phần tài sản chung bên trong tài sản chung (12) (Chia",
+    "choices": [
+      "chung, sau đó chia thừa kế theo di sản thừa kế)",
+      "thừa kế, các phần tử dưới đây được nhận thừa kế",
+      "tài sản riêng của thừa kế và phần tài sản chung bên trong tài sản chung (12) (Chia",
+      "tài sản riêng của thừa kế và phần tài sản chung bên trong tài sản chung (12)"
+    ],
+    "correct_letter": "C",
+    "context": "Di sản thừa kế là tài sản riêng của thừa kế và phần tài sản chung bên trong tài sản chung (12) (Chia đôi tài sản chung, sau đó chia thừa kế theo di sản thừa kế)"
+  },
+  {
+    "id": 2,
+    "question": "question: Ngai thaa k là what?",
+    "answer": "người còn sống (hoặc đã thành thai trước khi người chia thừa kế chết, được sinh ra hơn",
+    "choices": [
+      "pháp nhân (chỉ được thừa kế theo di chúc)",
+      "thừa kế, các phần tử dưới đây được nhận thừa kế",
+      "người còn sống (hoặc đã thành thai trước khi người chia thừa kế chết, được sinh ra hơn",
+      "question: What is ngi cn sng"
+    ],
+    "correct_letter": "C",
+    "context": "Vào thời điểm mở thừa kế, các phần tử dưới đây được nhận thừa kế Người thừa kế là người còn sống (hoặc đã thành thai trước khi người chia thừa kế chết, được sinh ra hơn 24 giờ) vào thời điểm mở thừa kế [sinh ra hơn 24 giờ = có khai sinh khai tử] Cơ quan tổ chức, pháp nhân (chỉ được thừa kế theo di chúc)"
+  },
+  {
+    "id": 3,
+    "question": "Theo đoạn văn, nhận định nào đúng về 'Người thừa kế có quyền từ chối nhận di sản thừa kế'?",
+    "answer": "trốn tránh nghĩa vụ tài sản)",
+    "choices": [
+      "trốn tránh nghĩa vụ tài sản)",
+      "quyền từ chối nhận di sản thừa kế nếu",
+      "có quyền nghĩa vụ tài sản liên quan tới nội dung, người không có",
+      "hưởng di sản"
+    ],
+    "correct_letter": "A",
+    "context": "Người thừa kế có quyền từ chối nhận di sản thừa kế nếu Lập thành văn bản có công chứng, chứng thực của UBND xã phường thị trấn (và phải cho người liên quan biết) (trừ việc từ chối nhằm trốn tránh nghĩa vụ tài sản)"
+  },
+  {
+    "id": 4,
+    "question": "Theo đoạn văn, nhận định nào đúng về 'Tính từ lúc mở di sản, thời hiệu để người thừa kế'?",
+    "answer": "di sản, thời hiệu để người thừa kế có thể yêu cầu Chia di",
+    "choices": [
+      "chung, sau đó chia thừa kế theo di sản thừa kế)",
+      "quyền từ chối nhận di sản thừa kế nếu",
+      "năm (đối với Bất Động Sản) và 10 năm (Động Sản)",
+      "di sản, thời hiệu để người thừa kế có thể yêu cầu Chia di"
+    ],
+    "correct_letter": "D",
+    "context": "Tính từ lúc mở di sản, thời hiệu để người thừa kế có thể yêu cầu Chia di sản 30 năm (đối với Bất Động Sản) và 10 năm (Động Sản)"
+  },
+  {
+    "id": 5,
+    "question": "Theo đoạn văn, nhận định nào đúng về 'Người lập di chúc không biết chữ hoặc bị hạn chế thì'?",
+    "answer": "rất nhiều, giống admin facebook thôi",
+    "choices": [
+      "không biết chữ hoặc bị hạn chế thì phải có người làm chứng, công",
+      "có quyền chỉ định, truất quyền, phân định tài sản, dành tài sản riêng",
+      "rất nhiều, giống admin facebook thôi",
+      "question: What is nói chung là"
+    ],
+    "correct_letter": "C",
+    "context": "Người lập di chúc không biết chữ hoặc bị hạn chế thì phải có người làm chứng, công chứng, chứng thực Người lập di chúc có quyền chỉ định, truất quyền, phân định tài sản, dành tài sản riêng, giao nghĩa vụ, chỉ định (nói chung là rất nhiều, giống admin facebook thôi.)"
+  },
+  {
+    "id": 6,
+    "question": "Theo đoạn văn, nhận định nào đúng về 'TỪNG TRANG VÀ BÊN CẠNH CHỖ TẨY XÓA CHỈNH SỬA Người thừa'?",
+    "answer": "CẠNH CHỖ TẨY XÓA CHỈNH SỬA Người thừa kế, người có quyền nghĩa vụ",
+    "choices": [
+      "CẠNH CHỖ TẨY XÓA CHỈNH SỬA Người thừa kế, người có quyền nghĩa vụ",
+      "quyền từ chối nhận di sản thừa kế nếu",
+      "question: What does 'TNG TRANG V BN' mean",
+      "có quyền nghĩa vụ tài sản liên quan tới nội dung, người không có"
+    ],
+    "correct_letter": "A",
+    "context": "TỪNG TRANG VÀ BÊN CẠNH CHỖ TẨY XÓA CHỈNH SỬA Người thừa kế, người có quyền nghĩa vụ tài sản liên quan tới nội dung, người không có năng lực hành vi (,người chưa thành niên)"
+  },
+  {
+    "id": 7,
+    "question": "Theo đoạn văn, nhận định nào đúng về 'Những người dưới đây được nhận 23 suất thừa kế, nếu theo'?",
+    "answer": "được nhận 23 suất thừa kế, nếu theo di chúc ít hơn thì họ",
+    "choices": [
+      "theo quy định đã có 23 suất chưa, nếu chưa có thì phải chia",
+      "chưa được công nhận (chưa có hiệu lực, chưa được chấp nhận)",
+      "thừa kế, các phần tử dưới đây được nhận thừa kế",
+      "được nhận 23 suất thừa kế, nếu theo di chúc ít hơn thì họ"
+    ],
+    "correct_letter": "D",
+    "context": "Những người dưới đây được nhận 23 suất thừa kế, nếu theo di chúc ít hơn thì họ được hưởng thêm Con thành niên nhưng không có khả năng lao động Xin li hôn mà chưa được công nhận (chưa có hiệu lực, chưa được chấp nhận)"
+  },
+  {
+    "id": 8,
+    "question": "Theo đoạn văn, nhận định nào đúng về 'Kết hôn với người khác sau khi người kia chết Chia thừa'?",
+    "answer": "khác sau khi người kia chết Chia thừa kế theo pháp luật (khi không",
+    "choices": [
+      "khác sau khi người kia chết Chia thừa kế theo pháp luật (khi không",
+      "pháp luật (khi không có di chúc, di chúc bị vi phạm, mất hiệu",
+      "question: What does 'Kt hôn vi' mean",
+      "định hoặc không có di chúc mới chia theo pháp luật"
+    ],
+    "correct_letter": "A",
+    "context": "Kết hôn với người khác sau khi người kia chết Chia thừa kế theo pháp luật (khi không có di chúc, di chúc bị vi phạm, mất hiệu lực pháp luật hoặc người theo di chúc chết hết hoặc không tồn tại, từ chối nhận hoặc mất quyền hưởng)"
+  },
+  {
+    "id": 9,
+    "question": "Theo đoạn văn, nhận định nào đúng về 'Chia đều cho mọi người trong hàng thừa kế trên cùng (nếu'?",
+    "answer": "người trong hàng thừa kế trên cùng (nếu chia cho hàng 1 rồi thì",
+    "choices": [
+      "được nhận 23 suất thừa kế, nếu theo di chúc ít hơn thì họ",
+      "thì xét xem có đúng quy định không",
+      "question: What does chia cho mi ngi do",
+      "người trong hàng thừa kế trên cùng (nếu chia cho hàng 1 rồi thì"
+    ],
+    "correct_letter": "D",
+    "context": "Chia đều cho mọi người trong hàng thừa kế trên cùng (nếu chia cho hàng 1 rồi thì không chia cho hàng 2, nếu hàng 1 không có ai thì xét hàng 2 - 3)"
+  },
+  {
+    "id": 10,
+    "question": "question: What is the name of the con Hàng tha k?",
+    "answer": "nhất vợ chồng, cha mẹ, con Hàng thừa kế thứ hai Ông, bà, anh",
+    "choices": [
+      "question: What is the name of the con Hàng tha k",
+      "hai Ông, bà, anh chị em, cháu (ruột, cả hai bên nội ngoại)",
+      "chia theo PL hay chia theo di chúc, hay chia theo cả hai",
+      "nhất vợ chồng, cha mẹ, con Hàng thừa kế thứ hai Ông, bà, anh"
+    ],
+    "correct_letter": "D",
+    "context": "Hàng thừa kế thứ nhất vợ chồng, cha mẹ, con Hàng thừa kế thứ hai Ông, bà, anh chị em, cháu (ruột, cả hai bên nội ngoại)"
+  }
+]

@@ -1,0 +1,100 @@
+ [
+    {
+      "context": "Học thuyết Mác-Lênin khẳng định bản chất giai cấp của nhà nước là công cụ thống trị của giai cấp này đối với giai cấp khác.",
+      "question": "Nhà nước do giai cấp thống trị lập nên để bảo vệ quyền và lợi ích của giai cấp mình là quan điểm của học thuyết nào?",
+      "answer": "Mác-Lênin",
+      "choices": ["Mác-Lênin", "Thần học", "Gia trưởng", "Khế ước xã hội"],
+      "question_type": "multiple_choice"
+    },
+    {
+      "context": "Nhà nước là tổ chức duy nhất có quyền lực công cộng đặc biệt, bao gồm quyền phân chia lãnh thổ và quản lý dân cư.",
+      "question": "Tổ chức có quyền phân chia lãnh thổ thành các đơn vị hành chính là:",
+      "answer": "Nhà nước",
+      "choices": ["Hội phụ nữ", "Mặt trận tổ quốc", "Công đoàn", "Nhà nước"],
+      "question_type": "multiple_choice"
+    },
+    {
+      "context": "Trong kiểu nhà nước XHCN, quyền lực thuộc về nhân dân, giai cấp công nhân và nhân dân lao động chiếm đa số trong xã hội.",
+      "question": "Kiểu Nhà nước mà trong đó giai cấp thống trị chiếm đa số trong xã hội là:",
+      "answer": "Xã hội chủ nghĩa",
+      "choices": ["Chủ nô", "Phong kiến", "Tư sản", "Xã hội chủ nghĩa"],
+      "question_type": "multiple_choice"
+    },
+    {
+      "context": "Hình thức chính thể phản ánh cách thức thành lập và mối quan hệ giữa các cơ quan quyền lực tối cao của nhà nước.",
+      "question": "Cách thức và trình tự thành lập ra các cơ quan quyền lực tối cao của nhà nước được gọi là:",
+      "answer": "Hình thức chính thể",
+      "choices": ["Hình thức chính thể", "Hình thức cấu trúc nhà nước", "Chế độ chính trị", "Hình thức nhà nước"],
+      "question_type": "multiple_choice"
+    },
+    {
+      "context": "Nhà nước đơn nhất có đặc trưng là chỉ có một hệ thống pháp luật và một hệ thống cơ quan quyền lực thống nhất.",
+      "question": "Hình thức cấu trúc Nhà nước đơn nhất có đặc điểm nào sau đây?",
+      "answer": "Một hệ thống pháp luật",
+      "choices": ["Một hệ thống pháp luật", "Hai hệ thống cơ quan Nhà nước", "Lãnh thổ có chủ quyền riêng", "Tất cả đều đúng"],
+      "question_type": "multiple_choice"
+    },
+    {
+      "context": "Trong chính thể Cộng hòa Tổng thống, Tổng thống vừa là người đứng đầu Nhà nước, vừa đứng đầu Chính phủ, thường không có chức danh Thủ tướng.",
+      "question": "Hình thức chính thể nào sau đây không tồn tại chức danh Thủ tướng?",
+      "answer": "Cộng hòa Tổng thống",
+      "choices": ["Cộng hòa đại nghị", "Quân chủ lập hiến", "Cộng hòa Tổng thống", "Cộng hòa lưỡng tính (hỗn hợp)"],
+      "question_type": "multiple_choice"
+    },
+    {
+      "context": "Việt Nam là quốc gia theo hình thức chính thể cộng hòa dân chủ nhân dân.",
+      "question": "Hình thức chính thể cộng hòa dân chủ nhân dân là hình thức chính thể của quốc gia nào?",
+      "answer": "Việt Nam",
+      "choices": ["Việt Nam", "Pháp", "Đức", "Nhật"],
+      "question_type": "multiple_choice"
+    },
+    {
+      "context": "Hiến pháp quy định nước Cộng hòa xã hội chủ nghĩa Việt Nam là một nước độc lập, có chủ quyền, thống nhất và toàn vẹn lãnh thổ.",
+      "question": "Hình thức cấu trúc của Nhà nước Việt nam là:",
+      "answer": "Nhà nước đơn nhất",
+      "choices": ["Nhà nước đơn nhất", "Nhà nước liên bang", "Nhà nước liên minh", "Tất cả đều đúng"],
+      "question_type": "multiple_choice"
+    },
+    {
+      "context": "Ở Việt Nam, Quốc hội và Hội đồng nhân dân các cấp là những cơ quan đại diện cho ý chí và nguyện vọng của nhân dân.",
+      "question": "Cơ quan quyền lực Nhà nước bao gồm:",
+      "answer": "Câu a và b đúng",
+      "choices": ["Quốc hội", "Hội đồng nhân dân", "Chính phủ", "Câu a và b đúng"],
+      "question_type": "multiple_choice"
+    },
+    {
+      "context": "Ủy ban Thường vụ Quốc hội là cơ quan thường trực của Quốc hội, thực hiện các nhiệm vụ giữa hai kỳ họp Quốc hội.",
+      "question": "Cơ quan thường trực của quốc hội là:",
+      "answer": "Uỷ ban thường vụ Quốc hội",
+      "choices": ["Chính phủ", "Uỷ ban thường vụ Quốc hội", "Hội đồng nhân dân các cấp", "Uỷ ban nhân dân các cấp"],
+      "question_type": "multiple_choice"
+    },
+    {
+      "context": "Bộ và các cơ quan ngang Bộ là cơ quan của Chính phủ thực hiện chức năng quản lý nhà nước về ngành, lĩnh vực trong phạm vi cả nước.",
+      "question": "Cơ quan quản lý Nhà nước cấp trung ương là:",
+      "answer": "Bộ và cơ quan ngang bộ",
+      "choices": ["Bộ và cơ quan ngang bộ", "Uỷ ban thường vụ quốc hội", "Toà án nhân dân tối cao", "Viện kiểm sát nhân dân tối cao"],
+      "question_type": "multiple_choice"
+    },
+    {
+      "context": "Quốc hội có nhiệm vụ và quyền hạn quyết định thành lập, giải thể, nhập, chia, điều chỉnh địa giới hành chính tỉnh, thành phố trực thuộc trung ương.",
+      "question": "Cơ quan nào có thẩm quyền quyết định việc chia, tách đơn vị hành chính cấp tỉnh?",
+      "answer": "Quốc hội",
+      "choices": ["Quốc hội", "Chính phủ", "Chủ tịch nước", "Bộ Chính trị"],
+      "question_type": "multiple_choice"
+    },
+    {
+      "context": "Đại xá là sự khoan hồng của Nhà nước nhằm tha tội hoàn toàn cho một loại tội phạm nhất định, thuộc thẩm quyền của Quốc hội.",
+      "question": "Cơ quan nào sau đây có thẩm quyền quyết định đại xá?",
+      "answer": "Quốc hội",
+      "choices": ["Quốc hội", "Chính phủ", "Chủ tịch nước", "Thủ tướng Chính phủ"],
+      "question_type": "multiple_choice"
+    },
+    {
+      "context": "Tính quy phạm phổ biến là đặc điểm riêng biệt của pháp luật so với các loại quy phạm xã hội khác như đạo đức hay tôn giáo.",
+      "question": "Tính quy phạm phổ biến là đặc tính của:",
+      "answer": "Pháp luật",
+      "choices": ["Pháp luật", "Đạo đức", "Tôn giáo", "Tổ chức xã hội"],
+      "question_type": "multiple_choice"
+    }
+  ]

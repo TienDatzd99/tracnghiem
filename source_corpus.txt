@@ -1,0 +1,104 @@
+Học thuyết Mác-Lênin khẳng định bản chất giai cấp của nhà nước là công cụ thống trị của giai cấp này đối với giai cấp khác.
+Nhà nước là tổ chức duy nhất có quyền lực công cộng đặc biệt, bao gồm quyền phân chia lãnh thổ và quản lý dân cư.
+Trong kiểu nhà nước XHCN, quyền lực thuộc về nhân dân, giai cấp công nhân và nhân dân lao động chiếm đa số trong xã hội.
+Hình thức chính thể phản ánh cách thức thành lập và mối quan hệ giữa các cơ quan quyền lực tối cao của nhà nước.
+Nhà nước đơn nhất có đặc trưng là chỉ có một hệ thống pháp luật và một hệ thống cơ quan quyền lực thống nhất.
+Trong chính thể Cộng hòa Tổng thống, Tổng thống vừa là người đứng đầu Nhà nước, vừa đứng đầu Chính phủ, thường không có chức danh Thủ tướng.
+Việt Nam là quốc gia theo hình thức chính thể cộng hòa dân chủ nhân dân.
+Hiến pháp quy định nước Cộng hòa xã hội chủ nghĩa Việt Nam là một nước độc lập, có chủ quyền, thống nhất và toàn vẹn lãnh thổ.
+Ở Việt Nam, Quốc hội và Hội đồng nhân dân các cấp là những cơ quan đại diện cho ý chí và nguyện vọng của nhân dân.
+Ủy ban Thường vụ Quốc hội là cơ quan thường trực của Quốc hội, thực hiện các nhiệm vụ giữa hai kỳ họp Quốc hội.
+Bộ và các cơ quan ngang Bộ là cơ quan của Chính phủ thực hiện chức năng quản lý nhà nước về ngành, lĩnh vực trong phạm vi cả nước.
+Quốc hội có nhiệm vụ và quyền hạn quyết định thành lập, giải thể, nhập, chia, điều chỉnh địa giới hành chính tỉnh, thành phố trực thuộc trung ương.
+Đại xá là sự khoan hồng của Nhà nước nhằm tha tội hoàn toàn cho một loại tội phạm nhất định, thuộc thẩm quyền của Quốc hội.
+Tính quy phạm phổ biến là đặc điểm riêng biệt của pháp luật so với các loại quy phạm xã hội khác như đạo đức hay tôn giáo.
+Claude Shannon, cha đẻ của lý thuyết thông tin, đã đề xuất đơn vị đo lường thông tin cơ bản dựa trên hệ nhị phân.
+Entropy là giá trị kỳ vọng (trung bình) của lượng tin riêng từ các biến cố của nguồn tin.
+Độ bất ngờ của nguồn tin là lớn nhất khi tất cả các ký hiệu có khả năng xuất hiện như nhau.
+Nếu một biến cố chắc chắn xảy ra, nó không mang lại thông tin mới nào cho người nhận.
+Lượng tin riêng tỷ lệ nghịch với xác suất xuất hiện của biến cố đó.
+Thông tin tương hỗ đại diện cho sự giảm bớt độ bất định của một biến ngẫu nhiên khi biết biến ngẫu nhiên kia.
+Khi hai nguồn tin không có mối liên hệ nào, biết tin từ nguồn này không giúp ích gì cho việc đoán nguồn kia.
+Entropy là một đại lượng không âm, đo lường mức độ hỗn loạn hoặc bất định.
+Entropy đồng thời của hệ thống bằng entropy của một thành phần cộng với entropy có điều kiện của thành phần còn lại.
+Thông tin tương hỗ có thể được tính bằng cách lấy entropy nguồn trừ đi nhiễu (entropy có điều kiện).
+Channel Capacity là giới hạn trên của tốc độ truyền tin mà tại đó thông tin có thể được truyền đi với lỗi nhỏ tùy ý.
+Công suất kênh là giá trị tối đa của thông tin tương hỗ qua tất cả các phân bố xác suất đầu vào.
+Định lý Shannon-Hartley xác định tốc độ truyền tin tối đa trên kênh có băng thông B và nhiễu trắng Gaussian.
+Công suất kênh tỷ lệ nghịch với mức độ nhiễu trong môi trường truyền dẫn.
+Nếu tín hiệu bị nhiễu hoàn toàn lấn át, không có thông tin hữu ích nào có thể được truyền đi.
+Mã hóa Huffman gán từ mã ngắn cho ký hiệu có xác suất cao và từ mã dài cho ký hiệu xác suất thấp.
+Đặc tính tiền tố đảm bảo rằng không có từ mã nào bị nhầm lẫn là phần đầu của một từ mã khác khi giải mã.
+Theo định lý mã hóa nguồn, độ dài trung bình của từ mã không bao giờ nhỏ hơn entropy của nguồn.
+Nén dữ liệu có thể đạt tới giới hạn lý thuyết là giá trị entropy của nguồn tin đó.
+Khi mọi ký hiệu đều quan trọng như nhau, việc sử dụng các độ dài khác nhau không mang lại hiệu quả nén.
+Khoảng cách Hamming tính số vị trí mà tại đó các bit tương ứng của hai chuỗi là khác nhau.
+Kiểm tra chẵn lẻ là phương pháp đơn giản nhất để xác định xem có lỗi xảy ra trong quá trình truyền hay không.
+Mã Hamming(7,4) là một ví dụ điển hình có khả năng tự động sửa lỗi đơn.
+Nếu tốc độ truyền nhỏ hơn công suất kênh, tồn tại một hệ thống mã hóa cho phép truyền tin với xác suất lỗi tiến về 0.
+Tốc độ mã thể hiện tỷ lệ giữa số bit thông tin thực tế trên tổng số bit truyền đi (bao gồm cả bit dư thừa).
+Divergence Kullback-Leibler (DKL) đo lường mức độ khác biệt giữa hai phân bố xác suất P và Q.
+Khoảng cách tương đối giữa hai phân bố bằng 0 chỉ khi hai phân bố đó hoàn toàn giống nhau.
+Đối với nguồn tin nhị phân (0 và 1), độ bất định lớn nhất khi khả năng xảy ra của 0 và 1 là ngang nhau.
+Tốc độ thông tin của nguồn đo lượng tin trung bình được tạo ra trong một đơn vị thời gian.
+Với n ký hiệu đồng xác suất, entropy được tính bằng $\log_2(n)$. Với $n=8$, kết quả là $\log_2(8)=3$.
+Tác phẩm 'Đạo đức cách mạng' là văn kiện quan trọng về xây dựng con người mới.
+Bài thơ 'Người đi tìm hình của Nước' ca ngợi giây phút Bác Hồ tìm thấy con đường cứu nước qua Luận cương của Lenin.
+Nhà nước dân chủ theo tư tưởng Hồ Chí Minh bao gồm dân chủ trực tiếp và dân chủ gián tiếp.
+Tự phê bình và phê bình là quy luật phát triển của Đảng, cốt để sửa chữa khuyết điểm, giúp nhau tiến bộ.
+Định nghĩa về văn hóa của Hồ Chí Minh được ghi chép trong Nhật ký trong tù.
+Thầy giáo Nguyễn Quý Song là người có ảnh hưởng đến tư duy học tiếng Pháp để hiểu đối phương của Nguyễn Tất Thành.
+Mặt trận dân tộc thống nhất đã thay đổi nhiều tên gọi để phù hợp với từng giai đoạn cách mạng.
+Khoảng thời gian ở Anh là lúc Người làm nhiều công việc lao động chân tay và tham gia các hoạt động chính trị.
+Tư tưởng về vấn đề dân tộc bao gồm các khía cạnh độc lập, tự do và giải phóng dân tộc.
+Hồ Chí Minh nhấn mạnh vai trò định hướng và dẫn dắt của văn hóa đối với sự phát triển quốc gia.
+Đại đoàn kết dân tộc cần những phương thức cụ thể để tập hợp mọi tầng lớp nhân dân.
+Văn hóa nghệ thuật là một mặt trận, và nghệ sĩ là chiến sĩ trên mặt trận đó.
+Thời gian tại Mỹ giúp Người quan sát thực tế xã hội tư bản và quyền con người.
+Chiến lược đại đoàn kết là một hệ thống các quan điểm về lực lượng và hình thức tổ chức.
+Con người luôn ở vị trí trung tâm, là mục tiêu cuối cùng của mọi hoạt động cách mạng.
+Tác phẩm thể hiện lòng biết ơn sâu sắc của Người đối với con đường mà Lenin đã vạch ra.
+Đảng muốn vững mạnh phải tuân thủ các nguyên tắc tổ chức và sinh hoạt nghiêm ngặt.
+Hồ Chí Minh tiếp thu có chọn lọc những giá trị nhân văn, tích cực từ các tôn giáo, học thuyết phương Đông.
+Xây dựng Nhà nước pháp quyền xã hội chủ nghĩa đòi hỏi sự thượng tôn pháp luật.
+Lãnh đạo phải đi sâu đi sát, lắng nghe ý kiến quần chúng nhưng không được mị dân.
+Đạo đức là gốc của người cách mạng, giống như nguồn của sông, gốc của cây.
+Các nguyên tắc này đảm bảo tính chiến đấu và sự đoàn kết thống nhất trong nội bộ Đảng.
+Đảng lãnh đạo Mặt trận bằng đường lối đúng đắn và uy tín cá nhân của các đảng viên.
+Đây là công thức tổng quát về mối quan hệ giữa Đảng, Nhà nước và Nhân dân tại Việt Nam.
+Đây là thời điểm Người bắt đầu nung nấu ý chí tìm hiểu thế giới phương Tây.
+Tác phẩm đề ra các chuẩn mực đạo đức mới cho nhân dân trong thời kỳ kháng chiến kiến quốc.
+Người dùng hình tượng này để mô tả bản chất bóc lột của chủ nghĩa thực dân tại chính quốc và thuộc địa.
+Ngôi nhà số 48 Hàng Ngang là nơi ghi dấu sự ra đời của bản Tuyên ngôn lịch sử.
+Giải quyết đúng đắn mối quan hệ giữa lợi ích cá nhân và lợi ích tập thể, lợi ích trước mắt và lâu dài.
+Đạo đức cách mạng thấm nhuần trong mọi hoạt động, từ tu dưỡng bản thân đến ứng xử với cộng đồng.
+Hệ điều hành đóng vai trò là cầu nối giữa người dùng và phần cứng, quản lý toàn bộ tài nguyên của hệ thống.
+Các nhiệm vụ cốt lõi của hệ điều hành bao gồm việc điều phối CPU, phân bổ bộ nhớ và điều khiển các thiết bị ngoại vi.
+Linux, Windows và macOS là những ví dụ điển hình về hệ điều hành máy tính phổ biến hiện nay.
+Kernel (nhân) là thành phần quan trọng nhất, quản lý các giao tiếp giữa phần mềm và phần cứng.
+Đa nhiệm là khả năng xử lý nhiều công việc hoặc tiến trình khác nhau trong cùng một khoảng thời gian.
+Tiến trình là một thực thể sống của chương trình khi nó được nạp vào bộ nhớ và cấp phát CPU.
+PCB lưu trữ mọi thông tin cần thiết để hệ điều hành có thể quản lý và điều phối một tiến trình cụ thể.
+Vòng đời của một tiến trình thường đi qua các trạng thái: Mới (New), Sẵn sàng (Ready), Đang chạy (Running), Chờ (Waiting) và Kết thúc (Terminated).
+FCFS là thuật toán lập lịch đơn giản nhất, tiến trình nào yêu cầu CPU trước sẽ được phục vụ trước.
+Round Robin sử dụng các định mức thời gian (time quantum) để đảm bảo tính công bằng cho mọi tiến trình.
+Phân trang giải quyết vấn đề phân mảnh ngoại vi bằng cách chia bộ nhớ vật lý thành các khung (frame) có kích thước cố định.
+Trong cơ chế phân trang, không gian địa chỉ logic được chia thành các khối gọi là trang (page).
+Thrashing là tình trạng hệ thống dành nhiều thời gian cho việc tráo đổi trang (swapping) hơn là thực hiện tiến trình.
+Bộ nhớ ảo cho phép thực thi các chương trình có kích thước lớn hơn dung lượng bộ nhớ vật lý thực tế.
+Thuật toán FIFO thay thế trang đã nằm trong bộ nhớ lâu nhất khi cần cấp phát không gian cho trang mới.
+Tắc nghẽn (Deadlock) xảy ra khi một nhóm tiến trình bị treo vì mỗi tiến trình đều chờ tài nguyên mà tiến trình khác đang giữ.
+Theo Coffman, deadlock xảy ra khi hội đủ 4 điều kiện: Loại trừ tương hỗ, Giữ và chờ, Không chiếm dụng và Chờ đợi vòng lặp.
+Semaphore là một công cụ trừu tượng dùng để kiểm soát việc truy cập của nhiều tiến trình vào tài nguyên dùng chung.
+Miền tương hỗ (Critical section) là phần chương trình có truy cập vào các tài nguyên hoặc biến dùng chung.
+Thuật toán Banker giúp hệ điều hành kiểm tra trạng thái an toàn trước khi cấp phát tài nguyên để tránh deadlock.
+Hệ thống tập tin tổ chức và kiểm soát cách dữ liệu được lưu trữ và truy xuất trên các thiết bị lưu trữ.
+Bảng phân phối tệp (FAT) là một kiến trúc hệ thống tập tin được sử dụng rộng rãi trên các ổ đĩa mềm và thẻ nhớ.
+Các thiết bị nhập/xuất cho phép máy tính tương tác với thế giới bên ngoài và người dùng.
+Vùng đệm (Buffer) giúp giải quyết sự chênh lệch về tốc độ giữa các thiết bị khi truyền nhận dữ liệu.
+Ngắt (Interrupt) cho phép các thiết bị ngoại vi thông báo cho CPU khi chúng cần được phục vụ ngay lập tức.
+Hệ điều hành thời gian thực được thiết kế cho các ứng dụng yêu cầu phản hồi trong một giới hạn thời gian cực ngắn.
+Đa xử lý (Multiprocessing) sử dụng hai hoặc nhiều CPU trong một hệ thống máy tính duy nhất.
+Chuyển đổi ngữ cảnh là quá trình lưu trữ trạng thái của một tiến trình để có thể khôi phục và tiếp tục chạy sau đó.
+Luồng (Thread) là đơn vị nhỏ nhất của việc sử dụng CPU, các luồng trong cùng một tiến trình chia sẻ tài nguyên với nhau.
+Bộ lập lịch (Scheduler) quyết định tiến trình nào trong hàng đợi sẵn sàng sẽ được cấp phát CPU tiếp theo.

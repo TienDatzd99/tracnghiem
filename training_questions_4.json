@@ -1,0 +1,216 @@
+{
+  "subject": "Operating Systems",
+  "description": "Bộ câu hỏi trắc nghiệm Hệ điều hành bao gồm quản lý tiến trình, bộ nhớ, Deadlock và hệ thống tập tin.",
+  "quiz_data": [
+    {
+      "context": "Hệ điều hành đóng vai trò là cầu nối giữa người dùng và phần cứng, quản lý toàn bộ tài nguyên của hệ thống.",
+      "question": "Hệ điều hành là:",
+      "answer": "Phần mềm hệ thống quản lý tài nguyên",
+      "choices": ["Phần mềm ứng dụng", "Phần mềm hệ thống quản lý tài nguyên", "Phần cứng máy tính", "Trình duyệt web"],
+      "question_type": "multiple_choice"
+    },
+    {
+      "context": "Các nhiệm vụ cốt lõi của hệ điều hành bao gồm việc điều phối CPU, phân bổ bộ nhớ và điều khiển các thiết bị ngoại vi.",
+      "question": "Chức năng chính của hệ điều hành là:",
+      "answer": "Quản lý CPU, bộ nhớ, thiết bị",
+      "choices": ["Soạn thảo văn bản", "Quản lý CPU, bộ nhớ, thiết bị", "Chơi game", "Lập trình"],
+      "question_type": "multiple_choice"
+    },
+    {
+      "context": "Linux, Windows và macOS là những ví dụ điển hình về hệ điều hành máy tính phổ biến hiện nay.",
+      "question": "Ví dụ về hệ điều hành là:",
+      "answer": "Linux",
+      "choices": ["Microsoft Word", "Photoshop", "Linux", "Chrome"],
+      "question_type": "multiple_choice"
+    },
+    {
+      "context": "Kernel (nhân) là thành phần quan trọng nhất, quản lý các giao tiếp giữa phần mềm và phần cứng.",
+      "question": "Kernel là:",
+      "answer": "Lõi của hệ điều hành",
+      "choices": ["Giao diện người dùng", "Lõi của hệ điều hành", "Ứng dụng văn phòng", "Bộ nhớ RAM"],
+      "question_type": "multiple_choice"
+    },
+    {
+      "context": "Đa nhiệm là khả năng xử lý nhiều công việc hoặc tiến trình khác nhau trong cùng một khoảng thời gian.",
+      "question": "Hệ điều hành đa nhiệm (multitasking) cho phép:",
+      "answer": "Chạy nhiều chương trình đồng thời",
+      "choices": ["Chạy 1 chương trình", "Chạy nhiều chương trình đồng thời", "Tắt máy tự động", "Tăng RAM"],
+      "question_type": "multiple_choice"
+    },
+    {
+      "context": "Tiến trình là một thực thể sống của chương trình khi nó được nạp vào bộ nhớ và cấp phát CPU.",
+      "question": "Tiến trình (process) là:",
+      "answer": "Chương trình đang thực thi",
+      "choices": ["Chương trình đang thực thi", "Tập tin", "Bộ nhớ", "CPU"],
+      "question_type": "multiple_choice"
+    },
+    {
+      "context": "PCB lưu trữ mọi thông tin cần thiết để hệ điều hành có thể quản lý và điều phối một tiến trình cụ thể.",
+      "question": "PCB là viết tắt của:",
+      "answer": "Process Control Block",
+      "choices": ["Process Control Block", "Program Code Block", "Personal Control Board", "Process Central Base"],
+      "question_type": "multiple_choice"
+    },
+    {
+      "context": "Vòng đời của một tiến trình thường đi qua các trạng thái: Mới (New), Sẵn sàng (Ready), Đang chạy (Running), Chờ (Waiting) và Kết thúc (Terminated).",
+      "question": "Trạng thái của tiến trình KHÔNG bao gồm:",
+      "answer": "Deleted",
+      "choices": ["Ready", "Running", "Waiting", "Deleted"],
+      "question_type": "multiple_choice"
+    },
+    {
+      "context": "FCFS là thuật toán lập lịch đơn giản nhất, tiến trình nào yêu cầu CPU trước sẽ được phục vụ trước.",
+      "question": "Thuật toán FCFS là:",
+      "answer": "Vào trước – ra trước",
+      "choices": ["Ưu tiên cao nhất", "Vào trước – ra trước", "Chia thời gian", "Ngẫu nhiên"],
+      "question_type": "multiple_choice"
+    },
+    {
+      "context": "Round Robin sử dụng các định mức thời gian (time quantum) để đảm bảo tính công bằng cho mọi tiến trình.",
+      "question": "Round Robin thuộc loại thuật toán nào?",
+      "answer": "Phân chia thời gian (Time-sharing)",
+      "choices": ["Không phân chia thời gian", "Phân chia thời gian (Time-sharing)", "FIFO", "Không có ngắt"],
+      "question_type": "multiple_choice"
+    },
+    {
+      "context": "Phân trang giải quyết vấn đề phân mảnh ngoại vi bằng cách chia bộ nhớ vật lý thành các khung (frame) có kích thước cố định.",
+      "question": "Phân trang (Paging) giúp:",
+      "answer": "Quản lý bộ nhớ hiệu quả",
+      "choices": ["Tăng tốc CPU", "Quản lý bộ nhớ hiệu quả", "Xóa file", "Tăng dung lượng ổ cứng"],
+      "question_type": "multiple_choice"
+    },
+    {
+      "context": "Trong cơ chế phân trang, không gian địa chỉ logic được chia thành các khối gọi là trang (page).",
+      "question": "Đơn vị cơ bản trong phân trang là:",
+      "answer": "Page",
+      "choices": ["Block", "Page", "Sector", "Bytecode"],
+      "question_type": "multiple_choice"
+    },
+    {
+      "context": "Thrashing là tình trạng hệ thống dành nhiều thời gian cho việc tráo đổi trang (swapping) hơn là thực hiện tiến trình.",
+      "question": "Hiện tượng thrashing xảy ra khi:",
+      "answer": "Quá nhiều lỗi trang",
+      "choices": ["CPU quá tải", "Quá nhiều lỗi trang", "Hết ổ cứng", "Lỗi bàn phím"],
+      "question_type": "multiple_choice"
+    },
+    {
+      "context": "Bộ nhớ ảo cho phép thực thi các chương trình có kích thước lớn hơn dung lượng bộ nhớ vật lý thực tế.",
+      "question": "Bộ nhớ ảo (Virtual Memory) cho phép:",
+      "answer": "Mở rộng RAM bằng đĩa",
+      "choices": ["Mở rộng RAM bằng đĩa", "Tăng CPU", "Giảm file", "Tắt máy"],
+      "question_type": "multiple_choice"
+    },
+    {
+      "context": "Thuật toán FIFO thay thế trang đã nằm trong bộ nhớ lâu nhất khi cần cấp phát không gian cho trang mới.",
+      "question": "FIFO trong thay thế trang nghĩa là:",
+      "answer": "Trang vào trước bị thay trước",
+      "choices": ["Trang mới nhất bị thay", "Trang vào trước bị thay trước", "Trang ngẫu nhiên", "Trang ít dùng nhất"],
+      "question_type": "multiple_choice"
+    },
+    {
+      "context": "Tắc nghẽn (Deadlock) xảy ra khi một nhóm tiến trình bị treo vì mỗi tiến trình đều chờ tài nguyên mà tiến trình khác đang giữ.",
+      "question": "Deadlock là:",
+      "answer": "Tình trạng chờ lẫn nhau vô hạn",
+      "choices": ["Tiến trình chạy nhanh", "Tình trạng chờ lẫn nhau vô hạn", "Lỗi RAM", "Tăng hiệu suất"],
+      "question_type": "multiple_choice"
+    },
+    {
+      "context": "Theo Coffman, deadlock xảy ra khi hội đủ 4 điều kiện: Loại trừ tương hỗ, Giữ và chờ, Không chiếm dụng và Chờ đợi vòng lặp.",
+      "question": "Điều kiện cần của deadlock bao gồm:",
+      "answer": "Tất cả các đáp án trên",
+      "choices": ["Mutual exclusion", "Hold and wait", "No preemption", "Tất cả các đáp án trên"],
+      "question_type": "multiple_choice"
+    },
+    {
+      "context": "Semaphore là một công cụ trừu tượng dùng để kiểm soát việc truy cập của nhiều tiến trình vào tài nguyên dùng chung.",
+      "question": "Semaphore dùng để:",
+      "answer": "Đồng bộ tiến trình",
+      "choices": ["Tăng tốc CPU", "Đồng bộ tiến trình", "Xóa file", "Tăng RAM"],
+      "question_type": "multiple_choice"
+    },
+    {
+      "context": "Miền tương hỗ (Critical section) là phần chương trình có truy cập vào các tài nguyên hoặc biến dùng chung.",
+      "question": "Critical section là:",
+      "answer": "Đoạn mã truy cập tài nguyên chung",
+      "choices": ["Vùng nhớ ảo", "Đoạn mã truy cập tài nguyên chung", "File hệ thống", "Bộ nhớ cache"],
+      "question_type": "multiple_choice"
+    },
+    {
+      "context": "Thuật toán Banker giúp hệ điều hành kiểm tra trạng thái an toàn trước khi cấp phát tài nguyên để tránh deadlock.",
+      "question": "Giải pháp tránh deadlock là:",
+      "answer": "Banker’s Algorithm",
+      "choices": ["Bỏ mutual exclusion", "Banker’s Algorithm", "Tắt máy", "Xóa RAM"],
+      "question_type": "multiple_choice"
+    },
+    {
+      "context": "Hệ thống tập tin tổ chức và kiểm soát cách dữ liệu được lưu trữ và truy xuất trên các thiết bị lưu trữ.",
+      "question": "Hệ thống tập tin dùng để:",
+      "answer": "Quản lý file và thư mục",
+      "choices": ["Quản lý file và thư mục", "Tăng CPU", "Chạy game", "Tăng RAM"],
+      "question_type": "multiple_choice"
+    },
+    {
+      "context": "Bảng phân phối tệp (FAT) là một kiến trúc hệ thống tập tin được sử dụng rộng rãi trên các ổ đĩa mềm và thẻ nhớ.",
+      "question": "FAT là viết tắt của:",
+      "answer": "File Allocation Table",
+      "choices": ["File Allocation Table", "Fast Access Tool", "File Access Terminal", "Free Allocation Table"],
+      "question_type": "multiple_choice"
+    },
+    {
+      "context": "Các thiết bị nhập/xuất cho phép máy tính tương tác với thế giới bên ngoài và người dùng.",
+      "question": "I/O là viết tắt của:",
+      "answer": "Input/Output",
+      "choices": ["Input/Output", "Internal Operation", "Internet Option", "Integrated Output"],
+      "question_type": "multiple_choice"
+    },
+    {
+      "context": "Vùng đệm (Buffer) giúp giải quyết sự chênh lệch về tốc độ giữa các thiết bị khi truyền nhận dữ liệu.",
+      "question": "Buffer dùng để:",
+      "answer": "Tạm lưu dữ liệu khi truyền",
+      "choices": ["Tạm lưu dữ liệu khi truyền", "Tăng CPU", "Xóa file", "Giảm RAM"],
+      "question_type": "multiple_choice"
+    },
+    {
+      "context": "Ngắt (Interrupt) cho phép các thiết bị ngoại vi thông báo cho CPU khi chúng cần được phục vụ ngay lập tức.",
+      "question": "Interrupt là:",
+      "answer": "Tín hiệu yêu cầu CPU xử lý",
+      "choices": ["Lệnh tắt máy", "Tín hiệu yêu cầu CPU xử lý", "Bộ nhớ", "Ổ cứng"],
+      "question_type": "multiple_choice"
+    },
+    {
+      "context": "Hệ điều hành thời gian thực được thiết kế cho các ứng dụng yêu cầu phản hồi trong một giới hạn thời gian cực ngắn.",
+      "question": "Hệ điều hành thời gian thực (RTOS) yêu cầu:",
+      "answer": "Độ trễ thấp và chính xác",
+      "choices": ["Độ trễ thấp và chính xác", "Dung lượng lớn", "Giao diện đẹp", "Chạy game tốt"],
+      "question_type": "multiple_choice"
+    },
+    {
+      "context": "Đa xử lý (Multiprocessing) sử dụng hai hoặc nhiều CPU trong một hệ thống máy tính duy nhất.",
+      "question": "Multiprocessing nghĩa là:",
+      "answer": "Nhiều CPU",
+      "choices": ["Nhiều tiến trình", "Nhiều CPU", "Nhiều file", "Nhiều RAM"],
+      "question_type": "multiple_choice"
+    },
+    {
+      "context": "Chuyển đổi ngữ cảnh là quá trình lưu trữ trạng thái của một tiến trình để có thể khôi phục và tiếp tục chạy sau đó.",
+      "question": "Context switch là:",
+      "answer": "Chuyển đổi giữa các tiến trình",
+      "choices": ["Đổi ngôn ngữ", "Chuyển đổi giữa các tiến trình", "Tắt máy", "Xóa bộ nhớ"],
+      "question_type": "multiple_choice"
+    },
+    {
+      "context": "Luồng (Thread) là đơn vị nhỏ nhất của việc sử dụng CPU, các luồng trong cùng một tiến trình chia sẻ tài nguyên với nhau.",
+      "question": "Thread khác process ở điểm:",
+      "answer": "Thread nhẹ hơn, dùng chung bộ nhớ",
+      "choices": ["Thread nhẹ hơn, dùng chung bộ nhớ", "Thread nặng hơn", "Thread không chạy", "Không khác"],
+      "question_type": "multiple_choice"
+    },
+    {
+      "context": "Bộ lập lịch (Scheduler) quyết định tiến trình nào trong hàng đợi sẵn sàng sẽ được cấp phát CPU tiếp theo.",
+      "question": "Scheduler dùng để:",
+      "answer": "Lập lịch CPU",
+      "choices": ["Quản lý file", "Lập lịch CPU", "Xóa tiến trình", "Tăng RAM"],
+      "question_type": "multiple_choice"
+    }
+  ]
+}

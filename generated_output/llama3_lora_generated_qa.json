@@ -1,0 +1,242 @@
+[
+  {
+    "question": "Nhà nước là công cụ thống trị của giai cấp nào?",
+    "choices": [
+      "Tư sản",
+      "Công nhân",
+      "Chủ nô",
+      "Nông dân"
+    ],
+    "correct_letter": "A",
+    "raw": "Câu hỏi: Nhà nước là công cụ thống trị của giai cấp nào?\nA. Tư sản\nB. Công nhân\nC. Chủ nô\nD. Nông dân\nĐáp án đúng: A",
+    "context": "Học thuyết Mác-Lênin khẳng định bản chất giai cấp của nhà nước là công cụ thống trị của giai cấp này đối với giai cấp khác."
+  },
+  {
+    "question": "Nhà nước có đặc điểm nào sau đây?",
+    "choices": [
+      "Chịu trách nhiệm trước pháp luật",
+      "Lãnh thổ và dân cư",
+      "Chia sẻ quyền lực",
+      "Chịu trách nhiệm trước dân tộc"
+    ],
+    "correct_letter": "B",
+    "raw": "Câu hỏi: Nhà nước có đặc điểm nào sau đây?\nA. Chịu trách nhiệm trước pháp luật\nB. Lãnh thổ và dân cư\nC. Chia sẻ quyền lực\nD. Chịu trách nhiệm trước dân tộc\nĐáp án đúng: B",
+    "context": "Nhà nước là tổ chức duy nhất có quyền lực công cộng đặc biệt, bao gồm quyền phân chia lãnh thổ và quản lý dân cư."
+  },
+  {
+    "question": "Ai là chủ thể của quyền lực nhà nước trong Nhà nước XHCN?",
+    "choices": [
+      "Nhà nước",
+      "Công dân",
+      "Tư nhân",
+      "Tư bản"
+    ],
+    "correct_letter": "A",
+    "raw": "Câu hỏi: Ai là chủ thể của quyền lực nhà nước trong Nhà nước XHCN?\nA. Nhà nước\nB. Công dân\nC. Tư nhân\nD. Tư bản\nĐáp án đúng: A",
+    "context": "Trong kiểu nhà nước XHCN, quyền lực thuộc về nhân dân, giai cấp công nhân và nhân dân lao động chiếm đa số trong xã hội."
+  },
+  {
+    "question": "Hình thức chính thể bao gồm:",
+    "choices": [
+      "Hình thức chính thể và hình thức tổ chức",
+      "Hình thức chính thể và hình thức hoạt động",
+      "Hình thức chính thể và hình thức phân chia quyền lực",
+      "Hình thức chính thể và hình thức quản lý"
+    ],
+    "correct_letter": "C",
+    "raw": "Câu hỏi: Hình thức chính thể bao gồm:\nA. Hình thức chính thể và hình thức tổ chức\nB. Hình thức chính thể và hình thức hoạt động\nC. Hình thức chính thể và hình thức phân chia quyền lực\nD. Hình thức chính thể và hình thức quản lý\nĐáp án đúng: C",
+    "context": "Hình thức chính thể phản ánh cách thức thành lập và mối quan hệ giữa các cơ quan quyền lực tối cao của nhà nước."
+  },
+  {
+    "question": "Nhà nước đơn nhất có đặc điểm:",
+    "choices": [
+      "Có nhiều hệ thống pháp luật",
+      "Có nhiều cơ quan quyền lực",
+      "Chỉ có một hệ thống pháp luật và một hệ thống cơ quan quyền lực thống nhất",
+      "Không có cơ quan quyền lực"
+    ],
+    "correct_letter": "C",
+    "raw": "Câu hỏi: Nhà nước đơn nhất có đặc điểm:\nA. Có nhiều hệ thống pháp luật\nB. Có nhiều cơ quan quyền lực\nC. Chỉ có một hệ thống pháp luật và một hệ thống cơ quan quyền lực thống nhất\nD. Không có cơ quan quyền lực\nĐáp án đúng: C",
+    "context": "Nhà nước đơn nhất có đặc trưng là chỉ có một hệ thống pháp luật và một hệ thống cơ quan quyền lực thống nhất."
+  },
+  {
+    "question": "Hình thức chính thể mà trong đó Tổng thống là người đứng đầu Nhà nước và Chính phủ là:",
+    "choices": [
+      "Đơn nhất",
+      "Đa hình thức",
+      "Cộng hòa Tổng thống",
+      "Quân chủ lập hiến"
+    ],
+    "correct_letter": "C",
+    "raw": "Câu hỏi: Hình thức chính thể mà trong đó Tổng thống là người đứng đầu Nhà nước và Chính phủ là:\nA. Đơn nhất\nB. Đa hình thức\nC. Cộng hòa Tổng thống\nD. Quân chủ lập hiến\nĐáp án đúng: C",
+    "context": "Trong chính thể Cộng hòa Tổng thống, Tổng thống vừa là người đứng đầu Nhà nước, vừa đứng đầu Chính phủ, thường không có chức danh Thủ tướng."
+  },
+  {
+    "question": "Hình thức chính thể của Nhà nước Cộng hòa xã hội chủ nghĩa Việt Nam là:",
+    "choices": [
+      "Quân chủ",
+      "Cộng hòa dân chủ nhân dân",
+      "Quân chủ lập hiến",
+      "Quân chủ thần quyền"
+    ],
+    "correct_letter": "B",
+    "raw": "Câu hỏi: Hình thức chính thể của Nhà nước Cộng hòa xã hội chủ nghĩa Việt Nam là:\nA. Quân chủ\nB. Cộng hòa dân chủ nhân dân\nC. Quân chủ lập hiến\nD. Quân chủ thần quyền\nĐáp án đúng: B",
+    "context": "Việt Nam là quốc gia theo hình thức chính thể cộng hòa dân chủ nhân dân."
+  },
+  {
+    "question": "Hiến pháp nước Cộng hòa xã hội chủ nghĩa Việt Nam quy định:",
+    "choices": [
+      "Nước Cộng hòa xã hội chủ nghĩa Việt Nam là một nước độc lập, có chủ quyền, thống nhất và toàn vẹn lãnh thổ",
+      "Nước Cộng hòa xã hội chủ nghĩa Việt Nam là một nước thuộc về Liên bang châu Á",
+      "Nước Cộng hòa xã hội chủ nghĩa Việt Nam là một nước thuộc về Liên minh châu Âu",
+      "Nước Cộng hòa xã hội chủ nghĩa Việt Nam là một nước thuộc về Liên minh châu Á-Thái Bình Dương"
+    ],
+    "correct_letter": "A",
+    "raw": "Câu hỏi: Hiến pháp nước Cộng hòa xã hội chủ nghĩa Việt Nam quy định:\nA. Nước Cộng hòa xã hội chủ nghĩa Việt Nam là một nước độc lập, có chủ quyền, thống nhất và toàn vẹn lãnh thổ\nB. Nước Cộng hòa xã hội chủ nghĩa Việt Nam là một nước thuộc về Liên bang châu Á\nC. Nước Cộng hòa xã hội chủ nghĩa Việt Nam là một nước thuộc về Liên minh châu Âu\nD. Nước Cộng hòa xã hội chủ nghĩa Việt Nam là một nước thuộc về Liên minh châu Á-Thái Bình Dương\nĐáp án đúng: A",
+    "context": "Hiến pháp quy định nước Cộng hòa xã hội chủ nghĩa Việt Nam là một nước độc lập, có chủ quyền, thống nhất và toàn vẹn lãnh thổ."
+  },
+  {
+    "question": "Cơ quan đại diện cho ý chí và nguyện vọng của nhân dân là:",
+    "choices": [
+      "Quốc hội",
+      "Chính phủ",
+      "Hội đồng nhân dân",
+      "Mặt trận thống nhất"
+    ],
+    "correct_letter": "A",
+    "raw": "Câu hỏi: Cơ quan đại diện cho ý chí và nguyện vọng của nhân dân là:\nA. Quốc hội\nB. Chính phủ\nC. Hội đồng nhân dân\nD. Mặt trận thống nhất\nĐáp án đúng: A",
+    "context": "Ở Việt Nam, Quốc hội và Hội đồng nhân dân các cấp là những cơ quan đại diện cho ý chí và nguyện vọng của nhân dân."
+  },
+  {
+    "question": "Cơ quan thường trực của Quốc hội là:",
+    "choices": [
+      "Chính phủ",
+      "Ủy ban Thường vụ Quốc hội",
+      "Quốc hội",
+      "Bộ trưởng"
+    ],
+    "correct_letter": "B",
+    "raw": "Câu hỏi: Cơ quan thường trực của Quốc hội là:\nA. Chính phủ\nB. Ủy ban Thường vụ Quốc hội\nC. Quốc hội\nD. Bộ trưởng\nĐáp án đúng: B",
+    "context": "Ủy ban Thường vụ Quốc hội là cơ quan thường trực của Quốc hội, thực hiện các nhiệm vụ giữa hai kỳ họp Quốc hội."
+  },
+  {
+    "question": "Cơ quan ngang Bộ là:",
+    "choices": [
+      "Bộ",
+      "Bộ và các cơ quan ngang Bộ",
+      "Cơ quan thuộc Chính phủ",
+      "Bộ trưởng"
+    ],
+    "correct_letter": "B",
+    "raw": "Câu hỏi: Cơ quan ngang Bộ là:\nA. Bộ\nB. Bộ và các cơ quan ngang Bộ\nC. Cơ quan thuộc Chính phủ\nD. Bộ trưởng\nĐáp án đúng: B",
+    "context": "Bộ và các cơ quan ngang Bộ là cơ quan của Chính phủ thực hiện chức năng quản lý nhà nước về ngành, lĩnh vực trong phạm vi cả nước."
+  },
+  {
+    "question": "Cơ quan nào có thẩm quyền quyết định thành lập, giải thể, nhập, chia, điều chỉnh địa giới hành chính tỉnh, thành phố trực thuộc trung ương?",
+    "choices": [
+      "Quốc hội",
+      "Chính phủ",
+      "Bộ trưởng Bộ Nội vụ",
+      "Chủ tịch nước"
+    ],
+    "correct_letter": "A",
+    "raw": "Câu hỏi: Cơ quan nào có thẩm quyền quyết định thành lập, giải thể, nhập, chia, điều chỉnh địa giới hành chính tỉnh, thành phố trực thuộc trung ương?\nA. Quốc hội\nB. Chính phủ\nC. Bộ trưởng Bộ Nội vụ\nD. Chủ tịch nước\nĐáp án đúng: A",
+    "context": "Quốc hội có nhiệm vụ và quyền hạn quyết định thành lập, giải thể, nhập, chia, điều chỉnh địa giới hành chính tỉnh, thành phố trực thuộc trung ương."
+  },
+  {
+    "question": "Cơ quan nào có thẩm quyền quyết định đại xá?",
+    "choices": [
+      "Quốc hội",
+      "Chính phủ",
+      "Chủ tịch nước",
+      "Bộ Công an"
+    ],
+    "correct_letter": "A",
+    "raw": "Câu hỏi: Cơ quan nào có thẩm quyền quyết định đại xá?\nA. Quốc hội\nB. Chính phủ\nC. Chủ tịch nước\nD. Bộ Công an\nĐáp án đúng: A",
+    "context": "Đại xá là sự khoan hồng của Nhà nước nhằm tha tội hoàn toàn cho một loại tội phạm nhất định, thuộc thẩm quyền của Quốc hội."
+  },
+  {
+    "question": "Đặc điểm riêng biệt của pháp luật so với đạo đức và tôn giáo là:",
+    "choices": [
+      "Tính bắt buộc",
+      "Tính phổ biến",
+      "Tính ngắn gọn",
+      "Tính khắt khe"
+    ],
+    "correct_letter": "B",
+    "raw": "Câu hỏi: Đặc điểm riêng biệt của pháp luật so với đạo đức và tôn giáo là:\nA. Tính bắt buộc\nB. Tính phổ biến\nC. Tính ngắn gọn\nD. Tính khắt khe\nĐáp án đúng: B",
+    "context": "Tính quy phạm phổ biến là đặc điểm riêng biệt của pháp luật so với các loại quy phạm xã hội khác như đạo đức hay tôn giáo."
+  },
+  {
+    "question": "Đơn vị đo lường thông tin cơ bản theo Claude Shannon là:",
+    "choices": [
+      "Bit",
+      "Byte",
+      "Kilobyte",
+      "Megabyte"
+    ],
+    "correct_letter": "A",
+    "raw": "Câu hỏi: Đơn vị đo lường thông tin cơ bản theo Claude Shannon là:\nA. Bit\nB. Byte\nC. Kilobyte\nD. Megabyte\nĐáp án đúng: A",
+    "context": "Claude Shannon, cha đẻ của lý thuyết thông tin, đã đề xuất đơn vị đo lường thông tin cơ bản dựa trên hệ nhị phân."
+  },
+  {
+    "question": "Entropy là:",
+    "choices": [
+      "Lượng tin riêng của biến cố",
+      "Lượng tin riêng của nguồn",
+      "Lượng tin riêng của biến cố khi biết biến cố khác",
+      "Lượng tin riêng của nguồn khi biết biến cố khác"
+    ],
+    "correct_letter": "B",
+    "raw": "Câu hỏi: Entropy là:\nA. Lượng tin riêng của biến cố\nB. Lượng tin riêng của nguồn\nC. Lượng tin riêng của biến cố khi biết biến cố khác\nD. Lượng tin riêng của nguồn khi biết biến cố khác\nĐáp án đúng: B",
+    "context": "Entropy là giá trị kỳ vọng (trung bình) của lượng tin riêng từ các biến cố của nguồn tin."
+  },
+  {
+    "question": "Độ bất ngờ của nguồn tin đạt cực đại khi:",
+    "choices": [
+      "I(X) = 0",
+      "I(X) = 1",
+      "I(X) = ∞",
+      "I(X) = -1"
+    ],
+    "correct_letter": "C",
+    "raw": "Câu hỏi: Độ bất ngờ của nguồn tin đạt cực đại khi:\nA. I(X) = 0\nB. I(X) = 1\nC. I(X) = ∞\nD. I(X) = -1\nĐáp án đúng: C",
+    "context": "Độ bất ngờ của nguồn tin là lớn nhất khi tất cả các ký hiệu có khả năng xuất hiện như nhau."
+  },
+  {
+    "question": "Nếu biến cố A chắc chắn xảy ra, thì:",
+    "choices": [
+      "H(I|A) = 0",
+      "H(I|A) = 1",
+      "H(I|A) = ∞",
+      "H(I|A) = -1"
+    ],
+    "correct_letter": "A",
+    "raw": "Câu hỏi: Nếu biến cố A chắc chắn xảy ra, thì:\nA. H(I|A) = 0\nB. H(I|A) = 1\nC. H(I|A) = ∞\nD. H(I|A) = -1\nĐáp án đúng: A",
+    "context": "Nếu một biến cố chắc chắn xảy ra, nó không mang lại thông tin mới nào cho người nhận."
+  },
+  {
+    "question": "Entropy của biến cố có xác suất p là:",
+    "choices": [
+      "-log(p)",
+      "log(p)",
+      "p",
+      "1/p"
+    ],
+    "correct_letter": "A",
+    "raw": "Câu hỏi: Entropy của biến cố có xác suất p là:\nA. -log(p)\nB. log(p)\nC. p\nD. 1/p\nĐáp án đúng: A",
+    "context": "Lượng tin riêng tỷ lệ nghịch với xác suất xuất hiện của biến cố đó."
+  },
+  {
+    "question": "Mutual information giữa hai biến cố X và Y đo:",
+    "choices": [
+      "Entropy của X",
+      "Entropy của Y",
+      "I(X;Y) ≥ 0",
+      "Entropy của X và Y"
+    ],
+    "correct_letter": "C",
+    "raw": "Câu hỏi: Mutual information giữa hai biến cố X và Y đo:\nA. Entropy của X\nB. Entropy của Y\nC. I(X;Y) ≥ 0\nD. Entropy của X và Y\nĐáp án đúng: C",
+    "context": "Thông tin tương hỗ đại diện cho sự giảm bớt độ bất định của một biến ngẫu nhiên khi biết biến ngẫu nhiên kia."
+  }
+]

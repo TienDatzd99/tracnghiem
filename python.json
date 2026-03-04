@@ -1,0 +1,2402 @@
+[
+  {
+    "context": "Trong Python, một số kiểu dữ liệu là mutable (có thể thay đổi) và một số là immutable.",
+    "question": "Kiểu dữ liệu nào sau đây là mutable?",
+    "answer": "list",
+    "choices": [
+      "int",
+      "str",
+      "tuple",
+      "list"
+    ],
+    "question_type": "multiple_choice"
+  },
+  {
+    "context": "Khóa (key) trong dict phải là kiểu hashable (băm được), thường là immutable.",
+    "question": "Đối tượng nào sau đây có thể làm key của dict?",
+    "answer": "tuple chứa các phần tử immutable",
+    "choices": [
+      "set",
+      "tuple chứa các phần tử immutable",
+      "list",
+      "dict"
+    ],
+    "question_type": "multiple_choice"
+  },
+  {
+    "context": "Cú pháp cắt lát (slicing) chuỗi/danh sách là s[start:stop:step].",
+    "question": "Biểu thức s[::-1] thường dùng để làm gì (với s là chuỗi hoặc list)?",
+    "answer": "Đảo ngược (reverse)",
+    "choices": [
+      "Đảo ngược (reverse)",
+      "Xóa phần tử cuối",
+      "Lấy phần tử đầu",
+      "Sắp xếp tăng dần"
+    ],
+    "question_type": "multiple_choice"
+  },
+  {
+    "context": "List comprehension tạo list ngắn gọn từ một iterable.",
+    "question": "Đoạn [x*x for x in range(5)] trả về gì?",
+    "answer": "[0, 1, 4, 9, 16]",
+    "choices": [
+      "(0, 1, 4, 9, 16)",
+      "[0, 1, 2, 3, 4]",
+      "[1, 4, 9, 16, 25]",
+      "[0, 1, 4, 9, 16]"
+    ],
+    "question_type": "multiple_choice"
+  },
+  {
+    "context": "Khối try/except dùng để bắt và xử lý ngoại lệ.",
+    "question": "Ngoại lệ nào thường xảy ra khi truy cập index vượt phạm vi của list?",
+    "answer": "IndexError",
+    "choices": [
+      "TypeError",
+      "KeyError",
+      "ValueError",
+      "IndexError"
+    ],
+    "question_type": "multiple_choice"
+  },
+  {
+    "context": "Trong Python, một số giá trị được coi là False trong ngữ cảnh boolean (falsy).",
+    "question": "Giá trị nào sau đây là falsy?",
+    "answer": "0",
+    "choices": [
+      "'0'",
+      "1",
+      "[0]",
+      "0"
+    ],
+    "question_type": "multiple_choice"
+  },
+  {
+    "context": "Tham số mặc định là mutable (như list) có thể gây lỗi do dùng chung giữa các lần gọi hàm.",
+    "question": "Vì sao không nên dùng list làm giá trị mặc định của tham số hàm?",
+    "answer": "Vì list mặc định được dùng chung giữa các lần gọi",
+    "choices": [
+      "Vì list luôn bị copy sâu (deep copy)",
+      "Vì list không thể truyền vào hàm",
+      "Vì list mặc định được dùng chung giữa các lần gọi",
+      "Vì list làm hàm chạy chậm hơn O(n^2)"
+    ],
+    "question_type": "multiple_choice"
+  },
+  {
+    "context": "Một số thao tác trên list có độ phức tạp khác nhau tùy vị trí.",
+    "question": "Độ phức tạp điển hình của list.pop(0) (xóa phần tử đầu) là gì?",
+    "answer": "O(n)",
+    "choices": [
+      "O(1)",
+      "O(log n)",
+      "O(n log n)",
+      "O(n)"
+    ],
+    "question_type": "multiple_choice"
+  },
+  {
+    "context": "set lưu các phần tử duy nhất (không trùng lặp).",
+    "question": "Cách nhanh để loại bỏ phần tử trùng trong một list a là gì?",
+    "answer": "list(set(a))",
+    "choices": [
+      "set(list(a))",
+      "tuple(a)",
+      "a.unique()",
+      "list(set(a))"
+    ],
+    "question_type": "multiple_choice"
+  },
+  {
+    "context": "Generator tạo ra giá trị từng phần (lazy), thường tiết kiệm bộ nhớ.",
+    "question": "Cú pháp nào tạo generator expression?",
+    "answer": "(x for x in range(10))",
+    "choices": [
+      "[x for x in range(10)]",
+      "(x for x in range(10))",
+      "{x for x in range(10)}",
+      "{x: x for x in range(10)}"
+    ],
+    "question_type": "multiple_choice"
+  },
+  {
+    "context": "Python dùng điều kiện if __name__ == '__main__' để phân biệt chạy trực tiếp hay import.",
+    "question": "Khi file được chạy trực tiếp, __name__ thường bằng giá trị nào?",
+    "answer": "'__main__'",
+    "choices": [
+      "'__main__'",
+      "'__package__'",
+      "'main'",
+      "'__file__'"
+    ],
+    "question_type": "multiple_choice"
+  },
+  {
+    "context": "f-string cho phép nhúng biểu thức vào chuỗi bằng cú pháp {expr}.",
+    "question": "Kết quả của f'5*5=25' là gì?",
+    "answer": "5*5=25",
+    "choices": [
+      "5*5=125",
+      "5*5=10",
+      "5*5={x*x}",
+      "5*5=25"
+    ],
+    "question_type": "multiple_choice"
+  },
+  {
+    "context": "Toán tử * có thể unpack list/tuple vào tham số hàm hoặc vào cấu trúc.",
+    "question": "Giá trị của a, b = [1, 2] là gì?",
+    "answer": "a=1, b=2",
+    "choices": [
+      "a=1, b=2",
+      "Lỗi vì list không unpack được",
+      "a=2, b=1",
+      "a=[1,2], b=None"
+    ],
+    "question_type": "multiple_choice"
+  },
+  {
+    "context": "Trong Python, một số kiểu dữ liệu là mutable (có thể thay đổi) và một số là immutable.",
+    "question": "Kiểu dữ liệu nào sau đây là mutable?",
+    "answer": "list",
+    "choices": [
+      "list",
+      "str",
+      "tuple",
+      "int"
+    ],
+    "question_type": "multiple_choice"
+  },
+  {
+    "context": "Khóa (key) trong dict phải là kiểu hashable (băm được), thường là immutable.",
+    "question": "Đối tượng nào sau đây có thể làm key của dict?",
+    "answer": "tuple chứa các phần tử immutable",
+    "choices": [
+      "set",
+      "dict",
+      "tuple chứa các phần tử immutable",
+      "list"
+    ],
+    "question_type": "multiple_choice"
+  },
+  {
+    "context": "Cú pháp cắt lát (slicing) chuỗi/danh sách là s[start:stop:step].",
+    "question": "Biểu thức s[::-1] thường dùng để làm gì (với s là chuỗi hoặc list)?",
+    "answer": "Đảo ngược (reverse)",
+    "choices": [
+      "Lấy phần tử đầu",
+      "Đảo ngược (reverse)",
+      "Sắp xếp tăng dần",
+      "Xóa phần tử cuối"
+    ],
+    "question_type": "multiple_choice"
+  },
+  {
+    "context": "List comprehension tạo list ngắn gọn từ một iterable.",
+    "question": "Đoạn [x*x for x in range(5)] trả về gì?",
+    "answer": "[0, 1, 4, 9, 16]",
+    "choices": [
+      "(0, 1, 4, 9, 16)",
+      "[0, 1, 4, 9, 16]",
+      "[1, 4, 9, 16, 25]",
+      "[0, 1, 2, 3, 4]"
+    ],
+    "question_type": "multiple_choice"
+  },
+  {
+    "context": "Khối try/except dùng để bắt và xử lý ngoại lệ.",
+    "question": "Ngoại lệ nào thường xảy ra khi truy cập index vượt phạm vi của list?",
+    "answer": "IndexError",
+    "choices": [
+      "ValueError",
+      "TypeError",
+      "IndexError",
+      "KeyError"
+    ],
+    "question_type": "multiple_choice"
+  },
+  {
+    "context": "Trong Python, một số giá trị được coi là False trong ngữ cảnh boolean (falsy).",
+    "question": "Giá trị nào sau đây là falsy?",
+    "answer": "0",
+    "choices": [
+      "'0'",
+      "0",
+      "1",
+      "[0]"
+    ],
+    "question_type": "multiple_choice"
+  },
+  {
+    "context": "Tham số mặc định là mutable (như list) có thể gây lỗi do dùng chung giữa các lần gọi hàm.",
+    "question": "Vì sao không nên dùng list làm giá trị mặc định của tham số hàm?",
+    "answer": "Vì list mặc định được dùng chung giữa các lần gọi",
+    "choices": [
+      "Vì list mặc định được dùng chung giữa các lần gọi",
+      "Vì list làm hàm chạy chậm hơn O(n^2)",
+      "Vì list không thể truyền vào hàm",
+      "Vì list luôn bị copy sâu (deep copy)"
+    ],
+    "question_type": "multiple_choice"
+  },
+  {
+    "context": "Một số thao tác trên list có độ phức tạp khác nhau tùy vị trí.",
+    "question": "Độ phức tạp điển hình của list.pop(0) (xóa phần tử đầu) là gì?",
+    "answer": "O(n)",
+    "choices": [
+      "O(n log n)",
+      "O(log n)",
+      "O(1)",
+      "O(n)"
+    ],
+    "question_type": "multiple_choice"
+  },
+  {
+    "context": "set lưu các phần tử duy nhất (không trùng lặp).",
+    "question": "Cách nhanh để loại bỏ phần tử trùng trong một list a là gì?",
+    "answer": "list(set(a))",
+    "choices": [
+      "tuple(a)",
+      "list(set(a))",
+      "set(list(a))",
+      "a.unique()"
+    ],
+    "question_type": "multiple_choice"
+  },
+  {
+    "context": "Generator tạo ra giá trị từng phần (lazy), thường tiết kiệm bộ nhớ.",
+    "question": "Cú pháp nào tạo generator expression?",
+    "answer": "(x for x in range(10))",
+    "choices": [
+      "{x for x in range(10)}",
+      "(x for x in range(10))",
+      "{x: x for x in range(10)}",
+      "[x for x in range(10)]"
+    ],
+    "question_type": "multiple_choice"
+  },
+  {
+    "context": "Python dùng điều kiện if __name__ == '__main__' để phân biệt chạy trực tiếp hay import.",
+    "question": "Khi file được chạy trực tiếp, __name__ thường bằng giá trị nào?",
+    "answer": "'__main__'",
+    "choices": [
+      "'__package__'",
+      "'__file__'",
+      "'main'",
+      "'__main__'"
+    ],
+    "question_type": "multiple_choice"
+  },
+  {
+    "context": "f-string cho phép nhúng biểu thức vào chuỗi bằng cú pháp {expr}.",
+    "question": "Kết quả của f'4*4=16' là gì?",
+    "answer": "4*4=16",
+    "choices": [
+      "4*4={x*x}",
+      "4*4=16",
+      "4*4=64",
+      "4*4=8"
+    ],
+    "question_type": "multiple_choice"
+  },
+  {
+    "context": "Toán tử * có thể unpack list/tuple vào tham số hàm hoặc vào cấu trúc.",
+    "question": "Giá trị của a, b = [1, 2] là gì?",
+    "answer": "a=1, b=2",
+    "choices": [
+      "a=1, b=2",
+      "a=2, b=1",
+      "Lỗi vì list không unpack được",
+      "a=[1,2], b=None"
+    ],
+    "question_type": "multiple_choice"
+  },
+  {
+    "context": "Trong Python, một số kiểu dữ liệu là mutable (có thể thay đổi) và một số là immutable.",
+    "question": "Kiểu dữ liệu nào sau đây là mutable?",
+    "answer": "list",
+    "choices": [
+      "str",
+      "list",
+      "tuple",
+      "int"
+    ],
+    "question_type": "multiple_choice"
+  },
+  {
+    "context": "Khóa (key) trong dict phải là kiểu hashable (băm được), thường là immutable.",
+    "question": "Đối tượng nào sau đây có thể làm key của dict?",
+    "answer": "tuple chứa các phần tử immutable",
+    "choices": [
+      "dict",
+      "tuple chứa các phần tử immutable",
+      "list",
+      "set"
+    ],
+    "question_type": "multiple_choice"
+  },
+  {
+    "context": "Cú pháp cắt lát (slicing) chuỗi/danh sách là s[start:stop:step].",
+    "question": "Biểu thức s[::-1] thường dùng để làm gì (với s là chuỗi hoặc list)?",
+    "answer": "Đảo ngược (reverse)",
+    "choices": [
+      "Đảo ngược (reverse)",
+      "Xóa phần tử cuối",
+      "Lấy phần tử đầu",
+      "Sắp xếp tăng dần"
+    ],
+    "question_type": "multiple_choice"
+  },
+  {
+    "context": "List comprehension tạo list ngắn gọn từ một iterable.",
+    "question": "Đoạn [x*x for x in range(5)] trả về gì?",
+    "answer": "[0, 1, 4, 9, 16]",
+    "choices": [
+      "[0, 1, 4, 9, 16]",
+      "(0, 1, 4, 9, 16)",
+      "[0, 1, 2, 3, 4]",
+      "[1, 4, 9, 16, 25]"
+    ],
+    "question_type": "multiple_choice"
+  },
+  {
+    "context": "Khối try/except dùng để bắt và xử lý ngoại lệ.",
+    "question": "Ngoại lệ nào thường xảy ra khi truy cập index vượt phạm vi của list?",
+    "answer": "IndexError",
+    "choices": [
+      "ValueError",
+      "TypeError",
+      "KeyError",
+      "IndexError"
+    ],
+    "question_type": "multiple_choice"
+  },
+  {
+    "context": "Trong Python, một số giá trị được coi là False trong ngữ cảnh boolean (falsy).",
+    "question": "Giá trị nào sau đây là falsy?",
+    "answer": "0",
+    "choices": [
+      "1",
+      "'0'",
+      "0",
+      "[0]"
+    ],
+    "question_type": "multiple_choice"
+  },
+  {
+    "context": "Tham số mặc định là mutable (như list) có thể gây lỗi do dùng chung giữa các lần gọi hàm.",
+    "question": "Vì sao không nên dùng list làm giá trị mặc định của tham số hàm?",
+    "answer": "Vì list mặc định được dùng chung giữa các lần gọi",
+    "choices": [
+      "Vì list luôn bị copy sâu (deep copy)",
+      "Vì list làm hàm chạy chậm hơn O(n^2)",
+      "Vì list không thể truyền vào hàm",
+      "Vì list mặc định được dùng chung giữa các lần gọi"
+    ],
+    "question_type": "multiple_choice"
+  },
+  {
+    "context": "Một số thao tác trên list có độ phức tạp khác nhau tùy vị trí.",
+    "question": "Độ phức tạp điển hình của list.pop(0) (xóa phần tử đầu) là gì?",
+    "answer": "O(n)",
+    "choices": [
+      "O(1)",
+      "O(n log n)",
+      "O(n)",
+      "O(log n)"
+    ],
+    "question_type": "multiple_choice"
+  },
+  {
+    "context": "set lưu các phần tử duy nhất (không trùng lặp).",
+    "question": "Cách nhanh để loại bỏ phần tử trùng trong một list a là gì?",
+    "answer": "list(set(a))",
+    "choices": [
+      "set(list(a))",
+      "list(set(a))",
+      "a.unique()",
+      "tuple(a)"
+    ],
+    "question_type": "multiple_choice"
+  },
+  {
+    "context": "Generator tạo ra giá trị từng phần (lazy), thường tiết kiệm bộ nhớ.",
+    "question": "Cú pháp nào tạo generator expression?",
+    "answer": "(x for x in range(10))",
+    "choices": [
+      "[x for x in range(10)]",
+      "{x for x in range(10)}",
+      "{x: x for x in range(10)}",
+      "(x for x in range(10))"
+    ],
+    "question_type": "multiple_choice"
+  },
+  {
+    "context": "Python dùng điều kiện if __name__ == '__main__' để phân biệt chạy trực tiếp hay import.",
+    "question": "Khi file được chạy trực tiếp, __name__ thường bằng giá trị nào?",
+    "answer": "'__main__'",
+    "choices": [
+      "'__package__'",
+      "'__main__'",
+      "'__file__'",
+      "'main'"
+    ],
+    "question_type": "multiple_choice"
+  },
+  {
+    "context": "f-string cho phép nhúng biểu thức vào chuỗi bằng cú pháp {expr}.",
+    "question": "Kết quả của f'3*3=9' là gì?",
+    "answer": "3*3=9",
+    "choices": [
+      "3*3=9",
+      "3*3=6",
+      "3*3=27",
+      "3*3={x*x}"
+    ],
+    "question_type": "multiple_choice"
+  },
+  {
+    "context": "Toán tử * có thể unpack list/tuple vào tham số hàm hoặc vào cấu trúc.",
+    "question": "Giá trị của a, b = [1, 2] là gì?",
+    "answer": "a=1, b=2",
+    "choices": [
+      "a=[1,2], b=None",
+      "a=2, b=1",
+      "Lỗi vì list không unpack được",
+      "a=1, b=2"
+    ],
+    "question_type": "multiple_choice"
+  },
+  {
+    "context": "Trong Python, một số kiểu dữ liệu là mutable (có thể thay đổi) và một số là immutable.",
+    "question": "Kiểu dữ liệu nào sau đây là mutable?",
+    "answer": "list",
+    "choices": [
+      "int",
+      "list",
+      "tuple",
+      "str"
+    ],
+    "question_type": "multiple_choice"
+  },
+  {
+    "context": "Khóa (key) trong dict phải là kiểu hashable (băm được), thường là immutable.",
+    "question": "Đối tượng nào sau đây có thể làm key của dict?",
+    "answer": "tuple chứa các phần tử immutable",
+    "choices": [
+      "tuple chứa các phần tử immutable",
+      "list",
+      "dict",
+      "set"
+    ],
+    "question_type": "multiple_choice"
+  },
+  {
+    "context": "Cú pháp cắt lát (slicing) chuỗi/danh sách là s[start:stop:step].",
+    "question": "Biểu thức s[::-1] thường dùng để làm gì (với s là chuỗi hoặc list)?",
+    "answer": "Đảo ngược (reverse)",
+    "choices": [
+      "Sắp xếp tăng dần",
+      "Đảo ngược (reverse)",
+      "Xóa phần tử cuối",
+      "Lấy phần tử đầu"
+    ],
+    "question_type": "multiple_choice"
+  },
+  {
+    "context": "List comprehension tạo list ngắn gọn từ một iterable.",
+    "question": "Đoạn [x*x for x in range(5)] trả về gì?",
+    "answer": "[0, 1, 4, 9, 16]",
+    "choices": [
+      "[0, 1, 2, 3, 4]",
+      "[1, 4, 9, 16, 25]",
+      "(0, 1, 4, 9, 16)",
+      "[0, 1, 4, 9, 16]"
+    ],
+    "question_type": "multiple_choice"
+  },
+  {
+    "context": "Khối try/except dùng để bắt và xử lý ngoại lệ.",
+    "question": "Ngoại lệ nào thường xảy ra khi truy cập index vượt phạm vi của list?",
+    "answer": "IndexError",
+    "choices": [
+      "IndexError",
+      "ValueError",
+      "KeyError",
+      "TypeError"
+    ],
+    "question_type": "multiple_choice"
+  },
+  {
+    "context": "Trong Python, một số giá trị được coi là False trong ngữ cảnh boolean (falsy).",
+    "question": "Giá trị nào sau đây là falsy?",
+    "answer": "0",
+    "choices": [
+      "1",
+      "0",
+      "[0]",
+      "'0'"
+    ],
+    "question_type": "multiple_choice"
+  },
+  {
+    "context": "Tham số mặc định là mutable (như list) có thể gây lỗi do dùng chung giữa các lần gọi hàm.",
+    "question": "Vì sao không nên dùng list làm giá trị mặc định của tham số hàm?",
+    "answer": "Vì list mặc định được dùng chung giữa các lần gọi",
+    "choices": [
+      "Vì list làm hàm chạy chậm hơn O(n^2)",
+      "Vì list không thể truyền vào hàm",
+      "Vì list mặc định được dùng chung giữa các lần gọi",
+      "Vì list luôn bị copy sâu (deep copy)"
+    ],
+    "question_type": "multiple_choice"
+  },
+  {
+    "context": "Một số thao tác trên list có độ phức tạp khác nhau tùy vị trí.",
+    "question": "Độ phức tạp điển hình của list.pop(0) (xóa phần tử đầu) là gì?",
+    "answer": "O(n)",
+    "choices": [
+      "O(1)",
+      "O(n)",
+      "O(n log n)",
+      "O(log n)"
+    ],
+    "question_type": "multiple_choice"
+  },
+  {
+    "context": "set lưu các phần tử duy nhất (không trùng lặp).",
+    "question": "Cách nhanh để loại bỏ phần tử trùng trong một list a là gì?",
+    "answer": "list(set(a))",
+    "choices": [
+      "list(set(a))",
+      "tuple(a)",
+      "set(list(a))",
+      "a.unique()"
+    ],
+    "question_type": "multiple_choice"
+  },
+  {
+    "context": "Generator tạo ra giá trị từng phần (lazy), thường tiết kiệm bộ nhớ.",
+    "question": "Cú pháp nào tạo generator expression?",
+    "answer": "(x for x in range(10))",
+    "choices": [
+      "[x for x in range(10)]",
+      "{x: x for x in range(10)}",
+      "(x for x in range(10))",
+      "{x for x in range(10)}"
+    ],
+    "question_type": "multiple_choice"
+  },
+  {
+    "context": "Python dùng điều kiện if __name__ == '__main__' để phân biệt chạy trực tiếp hay import.",
+    "question": "Khi file được chạy trực tiếp, __name__ thường bằng giá trị nào?",
+    "answer": "'__main__'",
+    "choices": [
+      "'__file__'",
+      "'__main__'",
+      "'__package__'",
+      "'main'"
+    ],
+    "question_type": "multiple_choice"
+  },
+  {
+    "context": "f-string cho phép nhúng biểu thức vào chuỗi bằng cú pháp {expr}.",
+    "question": "Kết quả của f'5*5=25' là gì?",
+    "answer": "5*5=25",
+    "choices": [
+      "5*5=125",
+      "5*5=10",
+      "5*5={x*x}",
+      "5*5=25"
+    ],
+    "question_type": "multiple_choice"
+  },
+  {
+    "context": "Toán tử * có thể unpack list/tuple vào tham số hàm hoặc vào cấu trúc.",
+    "question": "Giá trị của a, b = [1, 2] là gì?",
+    "answer": "a=1, b=2",
+    "choices": [
+      "a=1, b=2",
+      "a=2, b=1",
+      "a=[1,2], b=None",
+      "Lỗi vì list không unpack được"
+    ],
+    "question_type": "multiple_choice"
+  },
+  {
+    "context": "Trong Python, một số kiểu dữ liệu là mutable (có thể thay đổi) và một số là immutable.",
+    "question": "Kiểu dữ liệu nào sau đây là mutable?",
+    "answer": "list",
+    "choices": [
+      "list",
+      "int",
+      "tuple",
+      "str"
+    ],
+    "question_type": "multiple_choice"
+  },
+  {
+    "context": "Khóa (key) trong dict phải là kiểu hashable (băm được), thường là immutable.",
+    "question": "Đối tượng nào sau đây có thể làm key của dict?",
+    "answer": "tuple chứa các phần tử immutable",
+    "choices": [
+      "list",
+      "set",
+      "tuple chứa các phần tử immutable",
+      "dict"
+    ],
+    "question_type": "multiple_choice"
+  },
+  {
+    "context": "Cú pháp cắt lát (slicing) chuỗi/danh sách là s[start:stop:step].",
+    "question": "Biểu thức s[::-1] thường dùng để làm gì (với s là chuỗi hoặc list)?",
+    "answer": "Đảo ngược (reverse)",
+    "choices": [
+      "Xóa phần tử cuối",
+      "Đảo ngược (reverse)",
+      "Lấy phần tử đầu",
+      "Sắp xếp tăng dần"
+    ],
+    "question_type": "multiple_choice"
+  },
+  {
+    "context": "List comprehension tạo list ngắn gọn từ một iterable.",
+    "question": "Đoạn [x*x for x in range(5)] trả về gì?",
+    "answer": "[0, 1, 4, 9, 16]",
+    "choices": [
+      "[0, 1, 4, 9, 16]",
+      "[0, 1, 2, 3, 4]",
+      "(0, 1, 4, 9, 16)",
+      "[1, 4, 9, 16, 25]"
+    ],
+    "question_type": "multiple_choice"
+  },
+  {
+    "context": "Khối try/except dùng để bắt và xử lý ngoại lệ.",
+    "question": "Ngoại lệ nào thường xảy ra khi truy cập index vượt phạm vi của list?",
+    "answer": "IndexError",
+    "choices": [
+      "ValueError",
+      "KeyError",
+      "TypeError",
+      "IndexError"
+    ],
+    "question_type": "multiple_choice"
+  },
+  {
+    "context": "Trong Python, một số giá trị được coi là False trong ngữ cảnh boolean (falsy).",
+    "question": "Giá trị nào sau đây là falsy?",
+    "answer": "0",
+    "choices": [
+      "[0]",
+      "1",
+      "0",
+      "'0'"
+    ],
+    "question_type": "multiple_choice"
+  },
+  {
+    "context": "Tham số mặc định là mutable (như list) có thể gây lỗi do dùng chung giữa các lần gọi hàm.",
+    "question": "Vì sao không nên dùng list làm giá trị mặc định của tham số hàm?",
+    "answer": "Vì list mặc định được dùng chung giữa các lần gọi",
+    "choices": [
+      "Vì list không thể truyền vào hàm",
+      "Vì list mặc định được dùng chung giữa các lần gọi",
+      "Vì list làm hàm chạy chậm hơn O(n^2)",
+      "Vì list luôn bị copy sâu (deep copy)"
+    ],
+    "question_type": "multiple_choice"
+  },
+  {
+    "context": "Một số thao tác trên list có độ phức tạp khác nhau tùy vị trí.",
+    "question": "Độ phức tạp điển hình của list.pop(0) (xóa phần tử đầu) là gì?",
+    "answer": "O(n)",
+    "choices": [
+      "O(1)",
+      "O(log n)",
+      "O(n)",
+      "O(n log n)"
+    ],
+    "question_type": "multiple_choice"
+  },
+  {
+    "context": "set lưu các phần tử duy nhất (không trùng lặp).",
+    "question": "Cách nhanh để loại bỏ phần tử trùng trong một list a là gì?",
+    "answer": "list(set(a))",
+    "choices": [
+      "a.unique()",
+      "tuple(a)",
+      "list(set(a))",
+      "set(list(a))"
+    ],
+    "question_type": "multiple_choice"
+  },
+  {
+    "context": "Generator tạo ra giá trị từng phần (lazy), thường tiết kiệm bộ nhớ.",
+    "question": "Cú pháp nào tạo generator expression?",
+    "answer": "(x for x in range(10))",
+    "choices": [
+      "(x for x in range(10))",
+      "{x: x for x in range(10)}",
+      "{x for x in range(10)}",
+      "[x for x in range(10)]"
+    ],
+    "question_type": "multiple_choice"
+  },
+  {
+    "context": "Python dùng điều kiện if __name__ == '__main__' để phân biệt chạy trực tiếp hay import.",
+    "question": "Khi file được chạy trực tiếp, __name__ thường bằng giá trị nào?",
+    "answer": "'__main__'",
+    "choices": [
+      "'__file__'",
+      "'__main__'",
+      "'main'",
+      "'__package__'"
+    ],
+    "question_type": "multiple_choice"
+  },
+  {
+    "context": "f-string cho phép nhúng biểu thức vào chuỗi bằng cú pháp {expr}.",
+    "question": "Kết quả của f'8*8=64' là gì?",
+    "answer": "8*8=64",
+    "choices": [
+      "8*8=16",
+      "8*8={x*x}",
+      "8*8=64",
+      "8*8=512"
+    ],
+    "question_type": "multiple_choice"
+  },
+  {
+    "context": "Toán tử * có thể unpack list/tuple vào tham số hàm hoặc vào cấu trúc.",
+    "question": "Giá trị của a, b = [1, 2] là gì?",
+    "answer": "a=1, b=2",
+    "choices": [
+      "a=1, b=2",
+      "a=2, b=1",
+      "a=[1,2], b=None",
+      "Lỗi vì list không unpack được"
+    ],
+    "question_type": "multiple_choice"
+  },
+  {
+    "context": "Trong Python, một số kiểu dữ liệu là mutable (có thể thay đổi) và một số là immutable.",
+    "question": "Kiểu dữ liệu nào sau đây là mutable?",
+    "answer": "list",
+    "choices": [
+      "str",
+      "list",
+      "tuple",
+      "int"
+    ],
+    "question_type": "multiple_choice"
+  },
+  {
+    "context": "Khóa (key) trong dict phải là kiểu hashable (băm được), thường là immutable.",
+    "question": "Đối tượng nào sau đây có thể làm key của dict?",
+    "answer": "tuple chứa các phần tử immutable",
+    "choices": [
+      "tuple chứa các phần tử immutable",
+      "list",
+      "dict",
+      "set"
+    ],
+    "question_type": "multiple_choice"
+  },
+  {
+    "context": "Cú pháp cắt lát (slicing) chuỗi/danh sách là s[start:stop:step].",
+    "question": "Biểu thức s[::-1] thường dùng để làm gì (với s là chuỗi hoặc list)?",
+    "answer": "Đảo ngược (reverse)",
+    "choices": [
+      "Xóa phần tử cuối",
+      "Đảo ngược (reverse)",
+      "Lấy phần tử đầu",
+      "Sắp xếp tăng dần"
+    ],
+    "question_type": "multiple_choice"
+  },
+  {
+    "context": "List comprehension tạo list ngắn gọn từ một iterable.",
+    "question": "Đoạn [x*x for x in range(5)] trả về gì?",
+    "answer": "[0, 1, 4, 9, 16]",
+    "choices": [
+      "(0, 1, 4, 9, 16)",
+      "[0, 1, 2, 3, 4]",
+      "[1, 4, 9, 16, 25]",
+      "[0, 1, 4, 9, 16]"
+    ],
+    "question_type": "multiple_choice"
+  },
+  {
+    "context": "Khối try/except dùng để bắt và xử lý ngoại lệ.",
+    "question": "Ngoại lệ nào thường xảy ra khi truy cập index vượt phạm vi của list?",
+    "answer": "IndexError",
+    "choices": [
+      "IndexError",
+      "TypeError",
+      "KeyError",
+      "ValueError"
+    ],
+    "question_type": "multiple_choice"
+  },
+  {
+    "context": "Trong Python, một số giá trị được coi là False trong ngữ cảnh boolean (falsy).",
+    "question": "Giá trị nào sau đây là falsy?",
+    "answer": "0",
+    "choices": [
+      "'0'",
+      "[0]",
+      "1",
+      "0"
+    ],
+    "question_type": "multiple_choice"
+  },
+  {
+    "context": "Tham số mặc định là mutable (như list) có thể gây lỗi do dùng chung giữa các lần gọi hàm.",
+    "question": "Vì sao không nên dùng list làm giá trị mặc định của tham số hàm?",
+    "answer": "Vì list mặc định được dùng chung giữa các lần gọi",
+    "choices": [
+      "Vì list luôn bị copy sâu (deep copy)",
+      "Vì list làm hàm chạy chậm hơn O(n^2)",
+      "Vì list không thể truyền vào hàm",
+      "Vì list mặc định được dùng chung giữa các lần gọi"
+    ],
+    "question_type": "multiple_choice"
+  },
+  {
+    "context": "Một số thao tác trên list có độ phức tạp khác nhau tùy vị trí.",
+    "question": "Độ phức tạp điển hình của list.pop(0) (xóa phần tử đầu) là gì?",
+    "answer": "O(n)",
+    "choices": [
+      "O(n log n)",
+      "O(1)",
+      "O(n)",
+      "O(log n)"
+    ],
+    "question_type": "multiple_choice"
+  },
+  {
+    "context": "set lưu các phần tử duy nhất (không trùng lặp).",
+    "question": "Cách nhanh để loại bỏ phần tử trùng trong một list a là gì?",
+    "answer": "list(set(a))",
+    "choices": [
+      "set(list(a))",
+      "a.unique()",
+      "tuple(a)",
+      "list(set(a))"
+    ],
+    "question_type": "multiple_choice"
+  },
+  {
+    "context": "Generator tạo ra giá trị từng phần (lazy), thường tiết kiệm bộ nhớ.",
+    "question": "Cú pháp nào tạo generator expression?",
+    "answer": "(x for x in range(10))",
+    "choices": [
+      "[x for x in range(10)]",
+      "(x for x in range(10))",
+      "{x for x in range(10)}",
+      "{x: x for x in range(10)}"
+    ],
+    "question_type": "multiple_choice"
+  },
+  {
+    "context": "Python dùng điều kiện if __name__ == '__main__' để phân biệt chạy trực tiếp hay import.",
+    "question": "Khi file được chạy trực tiếp, __name__ thường bằng giá trị nào?",
+    "answer": "'__main__'",
+    "choices": [
+      "'__main__'",
+      "'main'",
+      "'__file__'",
+      "'__package__'"
+    ],
+    "question_type": "multiple_choice"
+  },
+  {
+    "context": "f-string cho phép nhúng biểu thức vào chuỗi bằng cú pháp {expr}.",
+    "question": "Kết quả của f'3*3=9' là gì?",
+    "answer": "3*3=9",
+    "choices": [
+      "3*3=6",
+      "3*3={x*x}",
+      "3*3=9",
+      "3*3=27"
+    ],
+    "question_type": "multiple_choice"
+  },
+  {
+    "context": "Toán tử * có thể unpack list/tuple vào tham số hàm hoặc vào cấu trúc.",
+    "question": "Giá trị của a, b = [1, 2] là gì?",
+    "answer": "a=1, b=2",
+    "choices": [
+      "Lỗi vì list không unpack được",
+      "a=1, b=2",
+      "a=[1,2], b=None",
+      "a=2, b=1"
+    ],
+    "question_type": "multiple_choice"
+  },
+  {
+    "context": "Trong Python, một số kiểu dữ liệu là mutable (có thể thay đổi) và một số là immutable.",
+    "question": "Kiểu dữ liệu nào sau đây là mutable?",
+    "answer": "list",
+    "choices": [
+      "list",
+      "str",
+      "int",
+      "tuple"
+    ],
+    "question_type": "multiple_choice"
+  },
+  {
+    "context": "Khóa (key) trong dict phải là kiểu hashable (băm được), thường là immutable.",
+    "question": "Đối tượng nào sau đây có thể làm key của dict?",
+    "answer": "tuple chứa các phần tử immutable",
+    "choices": [
+      "tuple chứa các phần tử immutable",
+      "list",
+      "dict",
+      "set"
+    ],
+    "question_type": "multiple_choice"
+  },
+  {
+    "context": "Cú pháp cắt lát (slicing) chuỗi/danh sách là s[start:stop:step].",
+    "question": "Biểu thức s[::-1] thường dùng để làm gì (với s là chuỗi hoặc list)?",
+    "answer": "Đảo ngược (reverse)",
+    "choices": [
+      "Sắp xếp tăng dần",
+      "Lấy phần tử đầu",
+      "Xóa phần tử cuối",
+      "Đảo ngược (reverse)"
+    ],
+    "question_type": "multiple_choice"
+  },
+  {
+    "context": "List comprehension tạo list ngắn gọn từ một iterable.",
+    "question": "Đoạn [x*x for x in range(5)] trả về gì?",
+    "answer": "[0, 1, 4, 9, 16]",
+    "choices": [
+      "(0, 1, 4, 9, 16)",
+      "[0, 1, 2, 3, 4]",
+      "[1, 4, 9, 16, 25]",
+      "[0, 1, 4, 9, 16]"
+    ],
+    "question_type": "multiple_choice"
+  },
+  {
+    "context": "Khối try/except dùng để bắt và xử lý ngoại lệ.",
+    "question": "Ngoại lệ nào thường xảy ra khi truy cập index vượt phạm vi của list?",
+    "answer": "IndexError",
+    "choices": [
+      "TypeError",
+      "KeyError",
+      "IndexError",
+      "ValueError"
+    ],
+    "question_type": "multiple_choice"
+  },
+  {
+    "context": "Trong Python, một số giá trị được coi là False trong ngữ cảnh boolean (falsy).",
+    "question": "Giá trị nào sau đây là falsy?",
+    "answer": "0",
+    "choices": [
+      "0",
+      "[0]",
+      "'0'",
+      "1"
+    ],
+    "question_type": "multiple_choice"
+  },
+  {
+    "context": "Tham số mặc định là mutable (như list) có thể gây lỗi do dùng chung giữa các lần gọi hàm.",
+    "question": "Vì sao không nên dùng list làm giá trị mặc định của tham số hàm?",
+    "answer": "Vì list mặc định được dùng chung giữa các lần gọi",
+    "choices": [
+      "Vì list không thể truyền vào hàm",
+      "Vì list làm hàm chạy chậm hơn O(n^2)",
+      "Vì list mặc định được dùng chung giữa các lần gọi",
+      "Vì list luôn bị copy sâu (deep copy)"
+    ],
+    "question_type": "multiple_choice"
+  },
+  {
+    "context": "Một số thao tác trên list có độ phức tạp khác nhau tùy vị trí.",
+    "question": "Độ phức tạp điển hình của list.pop(0) (xóa phần tử đầu) là gì?",
+    "answer": "O(n)",
+    "choices": [
+      "O(n log n)",
+      "O(1)",
+      "O(n)",
+      "O(log n)"
+    ],
+    "question_type": "multiple_choice"
+  },
+  {
+    "context": "set lưu các phần tử duy nhất (không trùng lặp).",
+    "question": "Cách nhanh để loại bỏ phần tử trùng trong một list a là gì?",
+    "answer": "list(set(a))",
+    "choices": [
+      "list(set(a))",
+      "set(list(a))",
+      "a.unique()",
+      "tuple(a)"
+    ],
+    "question_type": "multiple_choice"
+  },
+  {
+    "context": "Generator tạo ra giá trị từng phần (lazy), thường tiết kiệm bộ nhớ.",
+    "question": "Cú pháp nào tạo generator expression?",
+    "answer": "(x for x in range(10))",
+    "choices": [
+      "[x for x in range(10)]",
+      "{x for x in range(10)}",
+      "(x for x in range(10))",
+      "{x: x for x in range(10)}"
+    ],
+    "question_type": "multiple_choice"
+  },
+  {
+    "context": "Python dùng điều kiện if __name__ == '__main__' để phân biệt chạy trực tiếp hay import.",
+    "question": "Khi file được chạy trực tiếp, __name__ thường bằng giá trị nào?",
+    "answer": "'__main__'",
+    "choices": [
+      "'__main__'",
+      "'main'",
+      "'__file__'",
+      "'__package__'"
+    ],
+    "question_type": "multiple_choice"
+  },
+  {
+    "context": "f-string cho phép nhúng biểu thức vào chuỗi bằng cú pháp {expr}.",
+    "question": "Kết quả của f'2*2=4' là gì?",
+    "answer": "2*2=4",
+    "choices": [
+      "2*2={x*x}",
+      "Không có đáp án đúng",
+      "2*2=8",
+      "2*2=4"
+    ],
+    "question_type": "multiple_choice"
+  },
+  {
+    "context": "Toán tử * có thể unpack list/tuple vào tham số hàm hoặc vào cấu trúc.",
+    "question": "Giá trị của a, b = [1, 2] là gì?",
+    "answer": "a=1, b=2",
+    "choices": [
+      "a=2, b=1",
+      "a=1, b=2",
+      "a=[1,2], b=None",
+      "Lỗi vì list không unpack được"
+    ],
+    "question_type": "multiple_choice"
+  },
+  {
+    "context": "Trong Python, một số kiểu dữ liệu là mutable (có thể thay đổi) và một số là immutable.",
+    "question": "Kiểu dữ liệu nào sau đây là mutable?",
+    "answer": "list",
+    "choices": [
+      "int",
+      "tuple",
+      "list",
+      "str"
+    ],
+    "question_type": "multiple_choice"
+  },
+  {
+    "context": "Khóa (key) trong dict phải là kiểu hashable (băm được), thường là immutable.",
+    "question": "Đối tượng nào sau đây có thể làm key của dict?",
+    "answer": "tuple chứa các phần tử immutable",
+    "choices": [
+      "dict",
+      "tuple chứa các phần tử immutable",
+      "list",
+      "set"
+    ],
+    "question_type": "multiple_choice"
+  },
+  {
+    "context": "Cú pháp cắt lát (slicing) chuỗi/danh sách là s[start:stop:step].",
+    "question": "Biểu thức s[::-1] thường dùng để làm gì (với s là chuỗi hoặc list)?",
+    "answer": "Đảo ngược (reverse)",
+    "choices": [
+      "Lấy phần tử đầu",
+      "Sắp xếp tăng dần",
+      "Đảo ngược (reverse)",
+      "Xóa phần tử cuối"
+    ],
+    "question_type": "multiple_choice"
+  },
+  {
+    "context": "List comprehension tạo list ngắn gọn từ một iterable.",
+    "question": "Đoạn [x*x for x in range(5)] trả về gì?",
+    "answer": "[0, 1, 4, 9, 16]",
+    "choices": [
+      "(0, 1, 4, 9, 16)",
+      "[1, 4, 9, 16, 25]",
+      "[0, 1, 4, 9, 16]",
+      "[0, 1, 2, 3, 4]"
+    ],
+    "question_type": "multiple_choice"
+  },
+  {
+    "context": "Khối try/except dùng để bắt và xử lý ngoại lệ.",
+    "question": "Ngoại lệ nào thường xảy ra khi truy cập index vượt phạm vi của list?",
+    "answer": "IndexError",
+    "choices": [
+      "TypeError",
+      "KeyError",
+      "ValueError",
+      "IndexError"
+    ],
+    "question_type": "multiple_choice"
+  },
+  {
+    "context": "Trong Python, một số giá trị được coi là False trong ngữ cảnh boolean (falsy).",
+    "question": "Giá trị nào sau đây là falsy?",
+    "answer": "0",
+    "choices": [
+      "1",
+      "[0]",
+      "'0'",
+      "0"
+    ],
+    "question_type": "multiple_choice"
+  },
+  {
+    "context": "Tham số mặc định là mutable (như list) có thể gây lỗi do dùng chung giữa các lần gọi hàm.",
+    "question": "Vì sao không nên dùng list làm giá trị mặc định của tham số hàm?",
+    "answer": "Vì list mặc định được dùng chung giữa các lần gọi",
+    "choices": [
+      "Vì list không thể truyền vào hàm",
+      "Vì list mặc định được dùng chung giữa các lần gọi",
+      "Vì list luôn bị copy sâu (deep copy)",
+      "Vì list làm hàm chạy chậm hơn O(n^2)"
+    ],
+    "question_type": "multiple_choice"
+  },
+  {
+    "context": "Một số thao tác trên list có độ phức tạp khác nhau tùy vị trí.",
+    "question": "Độ phức tạp điển hình của list.pop(0) (xóa phần tử đầu) là gì?",
+    "answer": "O(n)",
+    "choices": [
+      "O(n)",
+      "O(log n)",
+      "O(1)",
+      "O(n log n)"
+    ],
+    "question_type": "multiple_choice"
+  },
+  {
+    "context": "set lưu các phần tử duy nhất (không trùng lặp).",
+    "question": "Cách nhanh để loại bỏ phần tử trùng trong một list a là gì?",
+    "answer": "list(set(a))",
+    "choices": [
+      "list(set(a))",
+      "tuple(a)",
+      "set(list(a))",
+      "a.unique()"
+    ],
+    "question_type": "multiple_choice"
+  },
+  {
+    "context": "Generator tạo ra giá trị từng phần (lazy), thường tiết kiệm bộ nhớ.",
+    "question": "Cú pháp nào tạo generator expression?",
+    "answer": "(x for x in range(10))",
+    "choices": [
+      "{x for x in range(10)}",
+      "[x for x in range(10)]",
+      "{x: x for x in range(10)}",
+      "(x for x in range(10))"
+    ],
+    "question_type": "multiple_choice"
+  },
+  {
+    "context": "Python dùng điều kiện if __name__ == '__main__' để phân biệt chạy trực tiếp hay import.",
+    "question": "Khi file được chạy trực tiếp, __name__ thường bằng giá trị nào?",
+    "answer": "'__main__'",
+    "choices": [
+      "'__file__'",
+      "'main'",
+      "'__package__'",
+      "'__main__'"
+    ],
+    "question_type": "multiple_choice"
+  },
+  {
+    "context": "f-string cho phép nhúng biểu thức vào chuỗi bằng cú pháp {expr}.",
+    "question": "Kết quả của f'6*6=36' là gì?",
+    "answer": "6*6=36",
+    "choices": [
+      "6*6=12",
+      "6*6=36",
+      "6*6=216",
+      "6*6={x*x}"
+    ],
+    "question_type": "multiple_choice"
+  },
+  {
+    "context": "Toán tử * có thể unpack list/tuple vào tham số hàm hoặc vào cấu trúc.",
+    "question": "Giá trị của a, b = [1, 2] là gì?",
+    "answer": "a=1, b=2",
+    "choices": [
+      "Lỗi vì list không unpack được",
+      "a=1, b=2",
+      "a=[1,2], b=None",
+      "a=2, b=1"
+    ],
+    "question_type": "multiple_choice"
+  },
+  {
+    "context": "Trong Python, một số kiểu dữ liệu là mutable (có thể thay đổi) và một số là immutable.",
+    "question": "Kiểu dữ liệu nào sau đây là mutable?",
+    "answer": "list",
+    "choices": [
+      "int",
+      "list",
+      "str",
+      "tuple"
+    ],
+    "question_type": "multiple_choice"
+  },
+  {
+    "context": "Khóa (key) trong dict phải là kiểu hashable (băm được), thường là immutable.",
+    "question": "Đối tượng nào sau đây có thể làm key của dict?",
+    "answer": "tuple chứa các phần tử immutable",
+    "choices": [
+      "set",
+      "tuple chứa các phần tử immutable",
+      "dict",
+      "list"
+    ],
+    "question_type": "multiple_choice"
+  },
+  {
+    "context": "Cú pháp cắt lát (slicing) chuỗi/danh sách là s[start:stop:step].",
+    "question": "Biểu thức s[::-1] thường dùng để làm gì (với s là chuỗi hoặc list)?",
+    "answer": "Đảo ngược (reverse)",
+    "choices": [
+      "Lấy phần tử đầu",
+      "Xóa phần tử cuối",
+      "Sắp xếp tăng dần",
+      "Đảo ngược (reverse)"
+    ],
+    "question_type": "multiple_choice"
+  },
+  {
+    "context": "List comprehension tạo list ngắn gọn từ một iterable.",
+    "question": "Đoạn [x*x for x in range(5)] trả về gì?",
+    "answer": "[0, 1, 4, 9, 16]",
+    "choices": [
+      "[0, 1, 2, 3, 4]",
+      "[0, 1, 4, 9, 16]",
+      "(0, 1, 4, 9, 16)",
+      "[1, 4, 9, 16, 25]"
+    ],
+    "question_type": "multiple_choice"
+  },
+  {
+    "context": "Khối try/except dùng để bắt và xử lý ngoại lệ.",
+    "question": "Ngoại lệ nào thường xảy ra khi truy cập index vượt phạm vi của list?",
+    "answer": "IndexError",
+    "choices": [
+      "IndexError",
+      "KeyError",
+      "TypeError",
+      "ValueError"
+    ],
+    "question_type": "multiple_choice"
+  },
+  {
+    "context": "Trong Python, một số giá trị được coi là False trong ngữ cảnh boolean (falsy).",
+    "question": "Giá trị nào sau đây là falsy?",
+    "answer": "0",
+    "choices": [
+      "0",
+      "'0'",
+      "1",
+      "[0]"
+    ],
+    "question_type": "multiple_choice"
+  },
+  {
+    "context": "Tham số mặc định là mutable (như list) có thể gây lỗi do dùng chung giữa các lần gọi hàm.",
+    "question": "Vì sao không nên dùng list làm giá trị mặc định của tham số hàm?",
+    "answer": "Vì list mặc định được dùng chung giữa các lần gọi",
+    "choices": [
+      "Vì list mặc định được dùng chung giữa các lần gọi",
+      "Vì list làm hàm chạy chậm hơn O(n^2)",
+      "Vì list luôn bị copy sâu (deep copy)",
+      "Vì list không thể truyền vào hàm"
+    ],
+    "question_type": "multiple_choice"
+  },
+  {
+    "context": "Một số thao tác trên list có độ phức tạp khác nhau tùy vị trí.",
+    "question": "Độ phức tạp điển hình của list.pop(0) (xóa phần tử đầu) là gì?",
+    "answer": "O(n)",
+    "choices": [
+      "O(1)",
+      "O(n)",
+      "O(log n)",
+      "O(n log n)"
+    ],
+    "question_type": "multiple_choice"
+  },
+  {
+    "context": "set lưu các phần tử duy nhất (không trùng lặp).",
+    "question": "Cách nhanh để loại bỏ phần tử trùng trong một list a là gì?",
+    "answer": "list(set(a))",
+    "choices": [
+      "tuple(a)",
+      "a.unique()",
+      "list(set(a))",
+      "set(list(a))"
+    ],
+    "question_type": "multiple_choice"
+  },
+  {
+    "context": "Generator tạo ra giá trị từng phần (lazy), thường tiết kiệm bộ nhớ.",
+    "question": "Cú pháp nào tạo generator expression?",
+    "answer": "(x for x in range(10))",
+    "choices": [
+      "{x: x for x in range(10)}",
+      "(x for x in range(10))",
+      "[x for x in range(10)]",
+      "{x for x in range(10)}"
+    ],
+    "question_type": "multiple_choice"
+  },
+  {
+    "context": "Python dùng điều kiện if __name__ == '__main__' để phân biệt chạy trực tiếp hay import.",
+    "question": "Khi file được chạy trực tiếp, __name__ thường bằng giá trị nào?",
+    "answer": "'__main__'",
+    "choices": [
+      "'main'",
+      "'__main__'",
+      "'__file__'",
+      "'__package__'"
+    ],
+    "question_type": "multiple_choice"
+  },
+  {
+    "context": "f-string cho phép nhúng biểu thức vào chuỗi bằng cú pháp {expr}.",
+    "question": "Kết quả của f'6*6=36' là gì?",
+    "answer": "6*6=36",
+    "choices": [
+      "6*6=36",
+      "6*6={x*x}",
+      "6*6=12",
+      "6*6=216"
+    ],
+    "question_type": "multiple_choice"
+  },
+  {
+    "context": "Toán tử * có thể unpack list/tuple vào tham số hàm hoặc vào cấu trúc.",
+    "question": "Giá trị của a, b = [1, 2] là gì?",
+    "answer": "a=1, b=2",
+    "choices": [
+      "Lỗi vì list không unpack được",
+      "a=2, b=1",
+      "a=[1,2], b=None",
+      "a=1, b=2"
+    ],
+    "question_type": "multiple_choice"
+  },
+  {
+    "context": "Trong Python, một số kiểu dữ liệu là mutable (có thể thay đổi) và một số là immutable.",
+    "question": "Kiểu dữ liệu nào sau đây là mutable?",
+    "answer": "list",
+    "choices": [
+      "int",
+      "tuple",
+      "list",
+      "str"
+    ],
+    "question_type": "multiple_choice"
+  },
+  {
+    "context": "Khóa (key) trong dict phải là kiểu hashable (băm được), thường là immutable.",
+    "question": "Đối tượng nào sau đây có thể làm key của dict?",
+    "answer": "tuple chứa các phần tử immutable",
+    "choices": [
+      "tuple chứa các phần tử immutable",
+      "set",
+      "dict",
+      "list"
+    ],
+    "question_type": "multiple_choice"
+  },
+  {
+    "context": "Cú pháp cắt lát (slicing) chuỗi/danh sách là s[start:stop:step].",
+    "question": "Biểu thức s[::-1] thường dùng để làm gì (với s là chuỗi hoặc list)?",
+    "answer": "Đảo ngược (reverse)",
+    "choices": [
+      "Đảo ngược (reverse)",
+      "Sắp xếp tăng dần",
+      "Xóa phần tử cuối",
+      "Lấy phần tử đầu"
+    ],
+    "question_type": "multiple_choice"
+  },
+  {
+    "context": "List comprehension tạo list ngắn gọn từ một iterable.",
+    "question": "Đoạn [x*x for x in range(5)] trả về gì?",
+    "answer": "[0, 1, 4, 9, 16]",
+    "choices": [
+      "[1, 4, 9, 16, 25]",
+      "(0, 1, 4, 9, 16)",
+      "[0, 1, 4, 9, 16]",
+      "[0, 1, 2, 3, 4]"
+    ],
+    "question_type": "multiple_choice"
+  },
+  {
+    "context": "Khối try/except dùng để bắt và xử lý ngoại lệ.",
+    "question": "Ngoại lệ nào thường xảy ra khi truy cập index vượt phạm vi của list?",
+    "answer": "IndexError",
+    "choices": [
+      "IndexError",
+      "KeyError",
+      "TypeError",
+      "ValueError"
+    ],
+    "question_type": "multiple_choice"
+  },
+  {
+    "context": "Trong Python, một số giá trị được coi là False trong ngữ cảnh boolean (falsy).",
+    "question": "Giá trị nào sau đây là falsy?",
+    "answer": "0",
+    "choices": [
+      "[0]",
+      "0",
+      "'0'",
+      "1"
+    ],
+    "question_type": "multiple_choice"
+  },
+  {
+    "context": "Tham số mặc định là mutable (như list) có thể gây lỗi do dùng chung giữa các lần gọi hàm.",
+    "question": "Vì sao không nên dùng list làm giá trị mặc định của tham số hàm?",
+    "answer": "Vì list mặc định được dùng chung giữa các lần gọi",
+    "choices": [
+      "Vì list mặc định được dùng chung giữa các lần gọi",
+      "Vì list không thể truyền vào hàm",
+      "Vì list luôn bị copy sâu (deep copy)",
+      "Vì list làm hàm chạy chậm hơn O(n^2)"
+    ],
+    "question_type": "multiple_choice"
+  },
+  {
+    "context": "Một số thao tác trên list có độ phức tạp khác nhau tùy vị trí.",
+    "question": "Độ phức tạp điển hình của list.pop(0) (xóa phần tử đầu) là gì?",
+    "answer": "O(n)",
+    "choices": [
+      "O(log n)",
+      "O(1)",
+      "O(n)",
+      "O(n log n)"
+    ],
+    "question_type": "multiple_choice"
+  },
+  {
+    "context": "set lưu các phần tử duy nhất (không trùng lặp).",
+    "question": "Cách nhanh để loại bỏ phần tử trùng trong một list a là gì?",
+    "answer": "list(set(a))",
+    "choices": [
+      "tuple(a)",
+      "set(list(a))",
+      "list(set(a))",
+      "a.unique()"
+    ],
+    "question_type": "multiple_choice"
+  },
+  {
+    "context": "Generator tạo ra giá trị từng phần (lazy), thường tiết kiệm bộ nhớ.",
+    "question": "Cú pháp nào tạo generator expression?",
+    "answer": "(x for x in range(10))",
+    "choices": [
+      "{x: x for x in range(10)}",
+      "(x for x in range(10))",
+      "[x for x in range(10)]",
+      "{x for x in range(10)}"
+    ],
+    "question_type": "multiple_choice"
+  },
+  {
+    "context": "Python dùng điều kiện if __name__ == '__main__' để phân biệt chạy trực tiếp hay import.",
+    "question": "Khi file được chạy trực tiếp, __name__ thường bằng giá trị nào?",
+    "answer": "'__main__'",
+    "choices": [
+      "'__file__'",
+      "'main'",
+      "'__package__'",
+      "'__main__'"
+    ],
+    "question_type": "multiple_choice"
+  },
+  {
+    "context": "f-string cho phép nhúng biểu thức vào chuỗi bằng cú pháp {expr}.",
+    "question": "Kết quả của f'7*7=49' là gì?",
+    "answer": "7*7=49",
+    "choices": [
+      "7*7={x*x}",
+      "7*7=14",
+      "7*7=343",
+      "7*7=49"
+    ],
+    "question_type": "multiple_choice"
+  },
+  {
+    "context": "Toán tử * có thể unpack list/tuple vào tham số hàm hoặc vào cấu trúc.",
+    "question": "Giá trị của a, b = [1, 2] là gì?",
+    "answer": "a=1, b=2",
+    "choices": [
+      "Lỗi vì list không unpack được",
+      "a=[1,2], b=None",
+      "a=2, b=1",
+      "a=1, b=2"
+    ],
+    "question_type": "multiple_choice"
+  },
+  {
+    "context": "Trong Python, một số kiểu dữ liệu là mutable (có thể thay đổi) và một số là immutable.",
+    "question": "Kiểu dữ liệu nào sau đây là mutable?",
+    "answer": "list",
+    "choices": [
+      "tuple",
+      "int",
+      "list",
+      "str"
+    ],
+    "question_type": "multiple_choice"
+  },
+  {
+    "context": "Khóa (key) trong dict phải là kiểu hashable (băm được), thường là immutable.",
+    "question": "Đối tượng nào sau đây có thể làm key của dict?",
+    "answer": "tuple chứa các phần tử immutable",
+    "choices": [
+      "list",
+      "dict",
+      "tuple chứa các phần tử immutable",
+      "set"
+    ],
+    "question_type": "multiple_choice"
+  },
+  {
+    "context": "Cú pháp cắt lát (slicing) chuỗi/danh sách là s[start:stop:step].",
+    "question": "Biểu thức s[::-1] thường dùng để làm gì (với s là chuỗi hoặc list)?",
+    "answer": "Đảo ngược (reverse)",
+    "choices": [
+      "Xóa phần tử cuối",
+      "Đảo ngược (reverse)",
+      "Lấy phần tử đầu",
+      "Sắp xếp tăng dần"
+    ],
+    "question_type": "multiple_choice"
+  },
+  {
+    "context": "List comprehension tạo list ngắn gọn từ một iterable.",
+    "question": "Đoạn [x*x for x in range(5)] trả về gì?",
+    "answer": "[0, 1, 4, 9, 16]",
+    "choices": [
+      "[1, 4, 9, 16, 25]",
+      "[0, 1, 4, 9, 16]",
+      "(0, 1, 4, 9, 16)",
+      "[0, 1, 2, 3, 4]"
+    ],
+    "question_type": "multiple_choice"
+  },
+  {
+    "context": "Khối try/except dùng để bắt và xử lý ngoại lệ.",
+    "question": "Ngoại lệ nào thường xảy ra khi truy cập index vượt phạm vi của list?",
+    "answer": "IndexError",
+    "choices": [
+      "ValueError",
+      "IndexError",
+      "TypeError",
+      "KeyError"
+    ],
+    "question_type": "multiple_choice"
+  },
+  {
+    "context": "Trong Python, một số giá trị được coi là False trong ngữ cảnh boolean (falsy).",
+    "question": "Giá trị nào sau đây là falsy?",
+    "answer": "0",
+    "choices": [
+      "1",
+      "0",
+      "[0]",
+      "'0'"
+    ],
+    "question_type": "multiple_choice"
+  },
+  {
+    "context": "Tham số mặc định là mutable (như list) có thể gây lỗi do dùng chung giữa các lần gọi hàm.",
+    "question": "Vì sao không nên dùng list làm giá trị mặc định của tham số hàm?",
+    "answer": "Vì list mặc định được dùng chung giữa các lần gọi",
+    "choices": [
+      "Vì list luôn bị copy sâu (deep copy)",
+      "Vì list làm hàm chạy chậm hơn O(n^2)",
+      "Vì list mặc định được dùng chung giữa các lần gọi",
+      "Vì list không thể truyền vào hàm"
+    ],
+    "question_type": "multiple_choice"
+  },
+  {
+    "context": "Một số thao tác trên list có độ phức tạp khác nhau tùy vị trí.",
+    "question": "Độ phức tạp điển hình của list.pop(0) (xóa phần tử đầu) là gì?",
+    "answer": "O(n)",
+    "choices": [
+      "O(1)",
+      "O(log n)",
+      "O(n log n)",
+      "O(n)"
+    ],
+    "question_type": "multiple_choice"
+  },
+  {
+    "context": "set lưu các phần tử duy nhất (không trùng lặp).",
+    "question": "Cách nhanh để loại bỏ phần tử trùng trong một list a là gì?",
+    "answer": "list(set(a))",
+    "choices": [
+      "a.unique()",
+      "list(set(a))",
+      "set(list(a))",
+      "tuple(a)"
+    ],
+    "question_type": "multiple_choice"
+  },
+  {
+    "context": "Generator tạo ra giá trị từng phần (lazy), thường tiết kiệm bộ nhớ.",
+    "question": "Cú pháp nào tạo generator expression?",
+    "answer": "(x for x in range(10))",
+    "choices": [
+      "{x for x in range(10)}",
+      "[x for x in range(10)]",
+      "{x: x for x in range(10)}",
+      "(x for x in range(10))"
+    ],
+    "question_type": "multiple_choice"
+  },
+  {
+    "context": "Python dùng điều kiện if __name__ == '__main__' để phân biệt chạy trực tiếp hay import.",
+    "question": "Khi file được chạy trực tiếp, __name__ thường bằng giá trị nào?",
+    "answer": "'__main__'",
+    "choices": [
+      "'main'",
+      "'__package__'",
+      "'__file__'",
+      "'__main__'"
+    ],
+    "question_type": "multiple_choice"
+  },
+  {
+    "context": "f-string cho phép nhúng biểu thức vào chuỗi bằng cú pháp {expr}.",
+    "question": "Kết quả của f'8*8=64' là gì?",
+    "answer": "8*8=64",
+    "choices": [
+      "8*8=64",
+      "8*8=16",
+      "8*8=512",
+      "8*8={x*x}"
+    ],
+    "question_type": "multiple_choice"
+  },
+  {
+    "context": "Toán tử * có thể unpack list/tuple vào tham số hàm hoặc vào cấu trúc.",
+    "question": "Giá trị của a, b = [1, 2] là gì?",
+    "answer": "a=1, b=2",
+    "choices": [
+      "Lỗi vì list không unpack được",
+      "a=1, b=2",
+      "a=2, b=1",
+      "a=[1,2], b=None"
+    ],
+    "question_type": "multiple_choice"
+  },
+  {
+    "context": "Trong Python, một số kiểu dữ liệu là mutable (có thể thay đổi) và một số là immutable.",
+    "question": "Kiểu dữ liệu nào sau đây là mutable?",
+    "answer": "list",
+    "choices": [
+      "tuple",
+      "str",
+      "int",
+      "list"
+    ],
+    "question_type": "multiple_choice"
+  },
+  {
+    "context": "Khóa (key) trong dict phải là kiểu hashable (băm được), thường là immutable.",
+    "question": "Đối tượng nào sau đây có thể làm key của dict?",
+    "answer": "tuple chứa các phần tử immutable",
+    "choices": [
+      "list",
+      "set",
+      "dict",
+      "tuple chứa các phần tử immutable"
+    ],
+    "question_type": "multiple_choice"
+  },
+  {
+    "context": "Cú pháp cắt lát (slicing) chuỗi/danh sách là s[start:stop:step].",
+    "question": "Biểu thức s[::-1] thường dùng để làm gì (với s là chuỗi hoặc list)?",
+    "answer": "Đảo ngược (reverse)",
+    "choices": [
+      "Đảo ngược (reverse)",
+      "Lấy phần tử đầu",
+      "Sắp xếp tăng dần",
+      "Xóa phần tử cuối"
+    ],
+    "question_type": "multiple_choice"
+  },
+  {
+    "context": "List comprehension tạo list ngắn gọn từ một iterable.",
+    "question": "Đoạn [x*x for x in range(5)] trả về gì?",
+    "answer": "[0, 1, 4, 9, 16]",
+    "choices": [
+      "[1, 4, 9, 16, 25]",
+      "[0, 1, 4, 9, 16]",
+      "(0, 1, 4, 9, 16)",
+      "[0, 1, 2, 3, 4]"
+    ],
+    "question_type": "multiple_choice"
+  },
+  {
+    "context": "Khối try/except dùng để bắt và xử lý ngoại lệ.",
+    "question": "Ngoại lệ nào thường xảy ra khi truy cập index vượt phạm vi của list?",
+    "answer": "IndexError",
+    "choices": [
+      "TypeError",
+      "IndexError",
+      "KeyError",
+      "ValueError"
+    ],
+    "question_type": "multiple_choice"
+  },
+  {
+    "context": "Trong Python, một số giá trị được coi là False trong ngữ cảnh boolean (falsy).",
+    "question": "Giá trị nào sau đây là falsy?",
+    "answer": "0",
+    "choices": [
+      "0",
+      "'0'",
+      "[0]",
+      "1"
+    ],
+    "question_type": "multiple_choice"
+  },
+  {
+    "context": "Tham số mặc định là mutable (như list) có thể gây lỗi do dùng chung giữa các lần gọi hàm.",
+    "question": "Vì sao không nên dùng list làm giá trị mặc định của tham số hàm?",
+    "answer": "Vì list mặc định được dùng chung giữa các lần gọi",
+    "choices": [
+      "Vì list luôn bị copy sâu (deep copy)",
+      "Vì list không thể truyền vào hàm",
+      "Vì list làm hàm chạy chậm hơn O(n^2)",
+      "Vì list mặc định được dùng chung giữa các lần gọi"
+    ],
+    "question_type": "multiple_choice"
+  },
+  {
+    "context": "Một số thao tác trên list có độ phức tạp khác nhau tùy vị trí.",
+    "question": "Độ phức tạp điển hình của list.pop(0) (xóa phần tử đầu) là gì?",
+    "answer": "O(n)",
+    "choices": [
+      "O(n)",
+      "O(1)",
+      "O(log n)",
+      "O(n log n)"
+    ],
+    "question_type": "multiple_choice"
+  },
+  {
+    "context": "set lưu các phần tử duy nhất (không trùng lặp).",
+    "question": "Cách nhanh để loại bỏ phần tử trùng trong một list a là gì?",
+    "answer": "list(set(a))",
+    "choices": [
+      "tuple(a)",
+      "set(list(a))",
+      "list(set(a))",
+      "a.unique()"
+    ],
+    "question_type": "multiple_choice"
+  },
+  {
+    "context": "Generator tạo ra giá trị từng phần (lazy), thường tiết kiệm bộ nhớ.",
+    "question": "Cú pháp nào tạo generator expression?",
+    "answer": "(x for x in range(10))",
+    "choices": [
+      "{x: x for x in range(10)}",
+      "(x for x in range(10))",
+      "{x for x in range(10)}",
+      "[x for x in range(10)]"
+    ],
+    "question_type": "multiple_choice"
+  },
+  {
+    "context": "Python dùng điều kiện if __name__ == '__main__' để phân biệt chạy trực tiếp hay import.",
+    "question": "Khi file được chạy trực tiếp, __name__ thường bằng giá trị nào?",
+    "answer": "'__main__'",
+    "choices": [
+      "'__file__'",
+      "'main'",
+      "'__package__'",
+      "'__main__'"
+    ],
+    "question_type": "multiple_choice"
+  },
+  {
+    "context": "f-string cho phép nhúng biểu thức vào chuỗi bằng cú pháp {expr}.",
+    "question": "Kết quả của f'2*2=4' là gì?",
+    "answer": "2*2=4",
+    "choices": [
+      "2*2=8",
+      "Không có đáp án đúng",
+      "2*2=4",
+      "2*2={x*x}"
+    ],
+    "question_type": "multiple_choice"
+  },
+  {
+    "context": "Toán tử * có thể unpack list/tuple vào tham số hàm hoặc vào cấu trúc.",
+    "question": "Giá trị của a, b = [1, 2] là gì?",
+    "answer": "a=1, b=2",
+    "choices": [
+      "Lỗi vì list không unpack được",
+      "a=[1,2], b=None",
+      "a=1, b=2",
+      "a=2, b=1"
+    ],
+    "question_type": "multiple_choice"
+  },
+  {
+    "context": "Trong Python, một số kiểu dữ liệu là mutable (có thể thay đổi) và một số là immutable.",
+    "question": "Kiểu dữ liệu nào sau đây là mutable?",
+    "answer": "list",
+    "choices": [
+      "tuple",
+      "str",
+      "int",
+      "list"
+    ],
+    "question_type": "multiple_choice"
+  },
+  {
+    "context": "Khóa (key) trong dict phải là kiểu hashable (băm được), thường là immutable.",
+    "question": "Đối tượng nào sau đây có thể làm key của dict?",
+    "answer": "tuple chứa các phần tử immutable",
+    "choices": [
+      "set",
+      "dict",
+      "tuple chứa các phần tử immutable",
+      "list"
+    ],
+    "question_type": "multiple_choice"
+  },
+  {
+    "context": "Cú pháp cắt lát (slicing) chuỗi/danh sách là s[start:stop:step].",
+    "question": "Biểu thức s[::-1] thường dùng để làm gì (với s là chuỗi hoặc list)?",
+    "answer": "Đảo ngược (reverse)",
+    "choices": [
+      "Xóa phần tử cuối",
+      "Đảo ngược (reverse)",
+      "Sắp xếp tăng dần",
+      "Lấy phần tử đầu"
+    ],
+    "question_type": "multiple_choice"
+  },
+  {
+    "context": "List comprehension tạo list ngắn gọn từ một iterable.",
+    "question": "Đoạn [x*x for x in range(5)] trả về gì?",
+    "answer": "[0, 1, 4, 9, 16]",
+    "choices": [
+      "(0, 1, 4, 9, 16)",
+      "[1, 4, 9, 16, 25]",
+      "[0, 1, 4, 9, 16]",
+      "[0, 1, 2, 3, 4]"
+    ],
+    "question_type": "multiple_choice"
+  },
+  {
+    "context": "Khối try/except dùng để bắt và xử lý ngoại lệ.",
+    "question": "Ngoại lệ nào thường xảy ra khi truy cập index vượt phạm vi của list?",
+    "answer": "IndexError",
+    "choices": [
+      "ValueError",
+      "IndexError",
+      "KeyError",
+      "TypeError"
+    ],
+    "question_type": "multiple_choice"
+  },
+  {
+    "context": "Trong Python, một số giá trị được coi là False trong ngữ cảnh boolean (falsy).",
+    "question": "Giá trị nào sau đây là falsy?",
+    "answer": "0",
+    "choices": [
+      "'0'",
+      "[0]",
+      "0",
+      "1"
+    ],
+    "question_type": "multiple_choice"
+  },
+  {
+    "context": "Tham số mặc định là mutable (như list) có thể gây lỗi do dùng chung giữa các lần gọi hàm.",
+    "question": "Vì sao không nên dùng list làm giá trị mặc định của tham số hàm?",
+    "answer": "Vì list mặc định được dùng chung giữa các lần gọi",
+    "choices": [
+      "Vì list luôn bị copy sâu (deep copy)",
+      "Vì list mặc định được dùng chung giữa các lần gọi",
+      "Vì list không thể truyền vào hàm",
+      "Vì list làm hàm chạy chậm hơn O(n^2)"
+    ],
+    "question_type": "multiple_choice"
+  },
+  {
+    "context": "Một số thao tác trên list có độ phức tạp khác nhau tùy vị trí.",
+    "question": "Độ phức tạp điển hình của list.pop(0) (xóa phần tử đầu) là gì?",
+    "answer": "O(n)",
+    "choices": [
+      "O(n log n)",
+      "O(1)",
+      "O(log n)",
+      "O(n)"
+    ],
+    "question_type": "multiple_choice"
+  },
+  {
+    "context": "set lưu các phần tử duy nhất (không trùng lặp).",
+    "question": "Cách nhanh để loại bỏ phần tử trùng trong một list a là gì?",
+    "answer": "list(set(a))",
+    "choices": [
+      "list(set(a))",
+      "a.unique()",
+      "set(list(a))",
+      "tuple(a)"
+    ],
+    "question_type": "multiple_choice"
+  },
+  {
+    "context": "Generator tạo ra giá trị từng phần (lazy), thường tiết kiệm bộ nhớ.",
+    "question": "Cú pháp nào tạo generator expression?",
+    "answer": "(x for x in range(10))",
+    "choices": [
+      "(x for x in range(10))",
+      "{x: x for x in range(10)}",
+      "[x for x in range(10)]",
+      "{x for x in range(10)}"
+    ],
+    "question_type": "multiple_choice"
+  },
+  {
+    "context": "Python dùng điều kiện if __name__ == '__main__' để phân biệt chạy trực tiếp hay import.",
+    "question": "Khi file được chạy trực tiếp, __name__ thường bằng giá trị nào?",
+    "answer": "'__main__'",
+    "choices": [
+      "'__package__'",
+      "'__main__'",
+      "'__file__'",
+      "'main'"
+    ],
+    "question_type": "multiple_choice"
+  },
+  {
+    "context": "f-string cho phép nhúng biểu thức vào chuỗi bằng cú pháp {expr}.",
+    "question": "Kết quả của f'4*4=16' là gì?",
+    "answer": "4*4=16",
+    "choices": [
+      "4*4={x*x}",
+      "4*4=8",
+      "4*4=64",
+      "4*4=16"
+    ],
+    "question_type": "multiple_choice"
+  },
+  {
+    "context": "Toán tử * có thể unpack list/tuple vào tham số hàm hoặc vào cấu trúc.",
+    "question": "Giá trị của a, b = [1, 2] là gì?",
+    "answer": "a=1, b=2",
+    "choices": [
+      "a=1, b=2",
+      "a=[1,2], b=None",
+      "a=2, b=1",
+      "Lỗi vì list không unpack được"
+    ],
+    "question_type": "multiple_choice"
+  },
+  {
+    "context": "Trong Python, một số kiểu dữ liệu là mutable (có thể thay đổi) và một số là immutable.",
+    "question": "Kiểu dữ liệu nào sau đây là mutable?",
+    "answer": "list",
+    "choices": [
+      "tuple",
+      "int",
+      "list",
+      "str"
+    ],
+    "question_type": "multiple_choice"
+  },
+  {
+    "context": "Khóa (key) trong dict phải là kiểu hashable (băm được), thường là immutable.",
+    "question": "Đối tượng nào sau đây có thể làm key của dict?",
+    "answer": "tuple chứa các phần tử immutable",
+    "choices": [
+      "tuple chứa các phần tử immutable",
+      "dict",
+      "list",
+      "set"
+    ],
+    "question_type": "multiple_choice"
+  },
+  {
+    "context": "Cú pháp cắt lát (slicing) chuỗi/danh sách là s[start:stop:step].",
+    "question": "Biểu thức s[::-1] thường dùng để làm gì (với s là chuỗi hoặc list)?",
+    "answer": "Đảo ngược (reverse)",
+    "choices": [
+      "Đảo ngược (reverse)",
+      "Lấy phần tử đầu",
+      "Sắp xếp tăng dần",
+      "Xóa phần tử cuối"
+    ],
+    "question_type": "multiple_choice"
+  },
+  {
+    "context": "List comprehension tạo list ngắn gọn từ một iterable.",
+    "question": "Đoạn [x*x for x in range(5)] trả về gì?",
+    "answer": "[0, 1, 4, 9, 16]",
+    "choices": [
+      "[1, 4, 9, 16, 25]",
+      "[0, 1, 2, 3, 4]",
+      "[0, 1, 4, 9, 16]",
+      "(0, 1, 4, 9, 16)"
+    ],
+    "question_type": "multiple_choice"
+  },
+  {
+    "context": "Khối try/except dùng để bắt và xử lý ngoại lệ.",
+    "question": "Ngoại lệ nào thường xảy ra khi truy cập index vượt phạm vi của list?",
+    "answer": "IndexError",
+    "choices": [
+      "KeyError",
+      "TypeError",
+      "IndexError",
+      "ValueError"
+    ],
+    "question_type": "multiple_choice"
+  },
+  {
+    "context": "Trong Python, một số giá trị được coi là False trong ngữ cảnh boolean (falsy).",
+    "question": "Giá trị nào sau đây là falsy?",
+    "answer": "0",
+    "choices": [
+      "1",
+      "[0]",
+      "0",
+      "'0'"
+    ],
+    "question_type": "multiple_choice"
+  },
+  {
+    "context": "Tham số mặc định là mutable (như list) có thể gây lỗi do dùng chung giữa các lần gọi hàm.",
+    "question": "Vì sao không nên dùng list làm giá trị mặc định của tham số hàm?",
+    "answer": "Vì list mặc định được dùng chung giữa các lần gọi",
+    "choices": [
+      "Vì list làm hàm chạy chậm hơn O(n^2)",
+      "Vì list luôn bị copy sâu (deep copy)",
+      "Vì list không thể truyền vào hàm",
+      "Vì list mặc định được dùng chung giữa các lần gọi"
+    ],
+    "question_type": "multiple_choice"
+  },
+  {
+    "context": "Một số thao tác trên list có độ phức tạp khác nhau tùy vị trí.",
+    "question": "Độ phức tạp điển hình của list.pop(0) (xóa phần tử đầu) là gì?",
+    "answer": "O(n)",
+    "choices": [
+      "O(1)",
+      "O(n)",
+      "O(log n)",
+      "O(n log n)"
+    ],
+    "question_type": "multiple_choice"
+  },
+  {
+    "context": "set lưu các phần tử duy nhất (không trùng lặp).",
+    "question": "Cách nhanh để loại bỏ phần tử trùng trong một list a là gì?",
+    "answer": "list(set(a))",
+    "choices": [
+      "set(list(a))",
+      "list(set(a))",
+      "tuple(a)",
+      "a.unique()"
+    ],
+    "question_type": "multiple_choice"
+  },
+  {
+    "context": "Generator tạo ra giá trị từng phần (lazy), thường tiết kiệm bộ nhớ.",
+    "question": "Cú pháp nào tạo generator expression?",
+    "answer": "(x for x in range(10))",
+    "choices": [
+      "[x for x in range(10)]",
+      "{x: x for x in range(10)}",
+      "(x for x in range(10))",
+      "{x for x in range(10)}"
+    ],
+    "question_type": "multiple_choice"
+  },
+  {
+    "context": "Python dùng điều kiện if __name__ == '__main__' để phân biệt chạy trực tiếp hay import.",
+    "question": "Khi file được chạy trực tiếp, __name__ thường bằng giá trị nào?",
+    "answer": "'__main__'",
+    "choices": [
+      "'main'",
+      "'__file__'",
+      "'__main__'",
+      "'__package__'"
+    ],
+    "question_type": "multiple_choice"
+  },
+  {
+    "context": "f-string cho phép nhúng biểu thức vào chuỗi bằng cú pháp {expr}.",
+    "question": "Kết quả của f'2*2=4' là gì?",
+    "answer": "2*2=4",
+    "choices": [
+      "Không có đáp án đúng",
+      "2*2={x*x}",
+      "2*2=8",
+      "2*2=4"
+    ],
+    "question_type": "multiple_choice"
+  },
+  {
+    "context": "Toán tử * có thể unpack list/tuple vào tham số hàm hoặc vào cấu trúc.",
+    "question": "Giá trị của a, b = [1, 2] là gì?",
+    "answer": "a=1, b=2",
+    "choices": [
+      "a=2, b=1",
+      "Lỗi vì list không unpack được",
+      "a=[1,2], b=None",
+      "a=1, b=2"
+    ],
+    "question_type": "multiple_choice"
+  },
+  {
+    "context": "Trong Python, một số kiểu dữ liệu là mutable (có thể thay đổi) và một số là immutable.",
+    "question": "Kiểu dữ liệu nào sau đây là mutable?",
+    "answer": "list",
+    "choices": [
+      "int",
+      "list",
+      "tuple",
+      "str"
+    ],
+    "question_type": "multiple_choice"
+  },
+  {
+    "context": "Khóa (key) trong dict phải là kiểu hashable (băm được), thường là immutable.",
+    "question": "Đối tượng nào sau đây có thể làm key của dict?",
+    "answer": "tuple chứa các phần tử immutable",
+    "choices": [
+      "tuple chứa các phần tử immutable",
+      "list",
+      "set",
+      "dict"
+    ],
+    "question_type": "multiple_choice"
+  },
+  {
+    "context": "Cú pháp cắt lát (slicing) chuỗi/danh sách là s[start:stop:step].",
+    "question": "Biểu thức s[::-1] thường dùng để làm gì (với s là chuỗi hoặc list)?",
+    "answer": "Đảo ngược (reverse)",
+    "choices": [
+      "Lấy phần tử đầu",
+      "Sắp xếp tăng dần",
+      "Xóa phần tử cuối",
+      "Đảo ngược (reverse)"
+    ],
+    "question_type": "multiple_choice"
+  },
+  {
+    "context": "List comprehension tạo list ngắn gọn từ một iterable.",
+    "question": "Đoạn [x*x for x in range(5)] trả về gì?",
+    "answer": "[0, 1, 4, 9, 16]",
+    "choices": [
+      "[0, 1, 4, 9, 16]",
+      "[1, 4, 9, 16, 25]",
+      "[0, 1, 2, 3, 4]",
+      "(0, 1, 4, 9, 16)"
+    ],
+    "question_type": "multiple_choice"
+  },
+  {
+    "context": "Khối try/except dùng để bắt và xử lý ngoại lệ.",
+    "question": "Ngoại lệ nào thường xảy ra khi truy cập index vượt phạm vi của list?",
+    "answer": "IndexError",
+    "choices": [
+      "IndexError",
+      "TypeError",
+      "ValueError",
+      "KeyError"
+    ],
+    "question_type": "multiple_choice"
+  },
+  {
+    "context": "Trong Python, một số giá trị được coi là False trong ngữ cảnh boolean (falsy).",
+    "question": "Giá trị nào sau đây là falsy?",
+    "answer": "0",
+    "choices": [
+      "[0]",
+      "1",
+      "'0'",
+      "0"
+    ],
+    "question_type": "multiple_choice"
+  },
+  {
+    "context": "Tham số mặc định là mutable (như list) có thể gây lỗi do dùng chung giữa các lần gọi hàm.",
+    "question": "Vì sao không nên dùng list làm giá trị mặc định của tham số hàm?",
+    "answer": "Vì list mặc định được dùng chung giữa các lần gọi",
+    "choices": [
+      "Vì list luôn bị copy sâu (deep copy)",
+      "Vì list mặc định được dùng chung giữa các lần gọi",
+      "Vì list làm hàm chạy chậm hơn O(n^2)",
+      "Vì list không thể truyền vào hàm"
+    ],
+    "question_type": "multiple_choice"
+  },
+  {
+    "context": "Một số thao tác trên list có độ phức tạp khác nhau tùy vị trí.",
+    "question": "Độ phức tạp điển hình của list.pop(0) (xóa phần tử đầu) là gì?",
+    "answer": "O(n)",
+    "choices": [
+      "O(n log n)",
+      "O(1)",
+      "O(log n)",
+      "O(n)"
+    ],
+    "question_type": "multiple_choice"
+  },
+  {
+    "context": "set lưu các phần tử duy nhất (không trùng lặp).",
+    "question": "Cách nhanh để loại bỏ phần tử trùng trong một list a là gì?",
+    "answer": "list(set(a))",
+    "choices": [
+      "a.unique()",
+      "set(list(a))",
+      "tuple(a)",
+      "list(set(a))"
+    ],
+    "question_type": "multiple_choice"
+  },
+  {
+    "context": "Generator tạo ra giá trị từng phần (lazy), thường tiết kiệm bộ nhớ.",
+    "question": "Cú pháp nào tạo generator expression?",
+    "answer": "(x for x in range(10))",
+    "choices": [
+      "[x for x in range(10)]",
+      "(x for x in range(10))",
+      "{x: x for x in range(10)}",
+      "{x for x in range(10)}"
+    ],
+    "question_type": "multiple_choice"
+  },
+  {
+    "context": "Python dùng điều kiện if __name__ == '__main__' để phân biệt chạy trực tiếp hay import.",
+    "question": "Khi file được chạy trực tiếp, __name__ thường bằng giá trị nào?",
+    "answer": "'__main__'",
+    "choices": [
+      "'__file__'",
+      "'__main__'",
+      "'__package__'",
+      "'main'"
+    ],
+    "question_type": "multiple_choice"
+  },
+  {
+    "context": "f-string cho phép nhúng biểu thức vào chuỗi bằng cú pháp {expr}.",
+    "question": "Kết quả của f'2*2=4' là gì?",
+    "answer": "2*2=4",
+    "choices": [
+      "Không có đáp án đúng",
+      "2*2=8",
+      "2*2=4",
+      "2*2={x*x}"
+    ],
+    "question_type": "multiple_choice"
+  },
+  {
+    "context": "Toán tử * có thể unpack list/tuple vào tham số hàm hoặc vào cấu trúc.",
+    "question": "Giá trị của a, b = [1, 2] là gì?",
+    "answer": "a=1, b=2",
+    "choices": [
+      "a=1, b=2",
+      "Lỗi vì list không unpack được",
+      "a=2, b=1",
+      "a=[1,2], b=None"
+    ],
+    "question_type": "multiple_choice"
+  },
+  {
+    "context": "Trong Python, một số kiểu dữ liệu là mutable (có thể thay đổi) và một số là immutable.",
+    "question": "Kiểu dữ liệu nào sau đây là mutable?",
+    "answer": "list",
+    "choices": [
+      "int",
+      "str",
+      "tuple",
+      "list"
+    ],
+    "question_type": "multiple_choice"
+  },
+  {
+    "context": "Khóa (key) trong dict phải là kiểu hashable (băm được), thường là immutable.",
+    "question": "Đối tượng nào sau đây có thể làm key của dict?",
+    "answer": "tuple chứa các phần tử immutable",
+    "choices": [
+      "list",
+      "dict",
+      "tuple chứa các phần tử immutable",
+      "set"
+    ],
+    "question_type": "multiple_choice"
+  },
+  {
+    "context": "Cú pháp cắt lát (slicing) chuỗi/danh sách là s[start:stop:step].",
+    "question": "Biểu thức s[::-1] thường dùng để làm gì (với s là chuỗi hoặc list)?",
+    "answer": "Đảo ngược (reverse)",
+    "choices": [
+      "Đảo ngược (reverse)",
+      "Lấy phần tử đầu",
+      "Sắp xếp tăng dần",
+      "Xóa phần tử cuối"
+    ],
+    "question_type": "multiple_choice"
+  },
+  {
+    "context": "List comprehension tạo list ngắn gọn từ một iterable.",
+    "question": "Đoạn [x*x for x in range(5)] trả về gì?",
+    "answer": "[0, 1, 4, 9, 16]",
+    "choices": [
+      "[1, 4, 9, 16, 25]",
+      "[0, 1, 4, 9, 16]",
+      "(0, 1, 4, 9, 16)",
+      "[0, 1, 2, 3, 4]"
+    ],
+    "question_type": "multiple_choice"
+  },
+  {
+    "context": "Khối try/except dùng để bắt và xử lý ngoại lệ.",
+    "question": "Ngoại lệ nào thường xảy ra khi truy cập index vượt phạm vi của list?",
+    "answer": "IndexError",
+    "choices": [
+      "IndexError",
+      "TypeError",
+      "ValueError",
+      "KeyError"
+    ],
+    "question_type": "multiple_choice"
+  }
+]

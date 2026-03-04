@@ -1,0 +1,20 @@
+Câu 1: A - Tư sản
+Câu 2: B - Lãnh thổ và dân cư
+Câu 3: A - Nhà nước
+Câu 4: C - Hình thức chính thể và hình thức phân chia quyền lực
+Câu 5: C - Chỉ có một hệ thống pháp luật và một hệ thống cơ quan quyền lực thống nhất
+Câu 6: C - Cộng hòa Tổng thống
+Câu 7: B - Cộng hòa dân chủ nhân dân
+Câu 8: A - Nước Cộng hòa xã hội chủ nghĩa Việt Nam là một nước độc lập, có chủ quyền, thống nhất và toàn vẹn lãnh thổ
+Câu 9: A - Quốc hội
+Câu 10: B - Ủy ban Thường vụ Quốc hội
+Câu 11: B - Bộ và các cơ quan ngang Bộ
+Câu 12: A - Quốc hội
+Câu 13: A - Quốc hội
+Câu 14: B - Tính phổ biến
+Câu 15: A - Bit
+Câu 16: B - Lượng tin riêng của nguồn
+Câu 17: C - I(X) = ∞
+Câu 18: A - H(I|A) = 0
+Câu 19: A - -log(p)
+Câu 20: C - I(X;Y) ≥ 0

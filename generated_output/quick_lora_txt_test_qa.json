@@ -1,0 +1,67 @@
+[
+  {
+    "question": "Theo pháp luật, Di sản thừa kế bao gồm:",
+    "choices": [
+      "Tất cả các tài sản riêng của người chết",
+      "Tất cả các tài sản riêng và tài sản chung",
+      "Tất cả tài sản riêng và tài sản chung trừ đi nghĩa vụ trả nợ",
+      "Tất cả các tài sản riêng của người chết trừ đi nghĩa vụ trả nợ"
+    ],
+    "correct_letter": "B",
+    "raw": "Câu hỏi: Theo pháp luật, Di sản thừa kế bao gồm:\nA. Tất cả các tài sản riêng của người chết\nB. Tất cả các tài sản riêng và tài sản chung\nC. Tất cả tài sản riêng và tài sản chung trừ đi nghĩa vụ trả nợ\nD. Tất cả các tài sản riêng của người chết trừ đi nghĩa vụ trả nợ\nĐáp án đúng: B",
+    "answer": "Tất cả các tài sản riêng và tài sản chung",
+    "context": "Di sản thừa kế là tài sản riêng của thừa kế và phần tài sản chung bên trong tài sản chung (12)"
+  },
+  {
+    "question": "Cách phân chia tài sản khi người chết không để lại di chúc là:",
+    "choices": [
+      "Chia đôi tài sản, chia thừa kế",
+      "Chia đều tài sản",
+      "Chia thừa kế",
+      "Chia đôi tài sản"
+    ],
+    "correct_letter": "A",
+    "raw": "Câu hỏi: Cách phân chia tài sản khi người chết không để lại di chúc là:\nA. Chia đôi tài sản, chia thừa kế\nB. Chia đều tài sản\nC. Chia thừa kế\nD. Chia đôi tài sản\nĐáp án đúng: A",
+    "answer": "Chia đôi tài sản, chia thừa kế",
+    "context": "(Chia đôi tài sản chung, sau đó chia thừa kế theo di sản thừa kế)."
+  },
+  {
+    "question": "Theo quy định của Bộ luật Dân sự, ai là người thừa kế khi không có di chúc?",
+    "choices": [
+      "Con",
+      "Vợ/chồng",
+      "Cha mẹ",
+      "Người không liên quan"
+    ],
+    "correct_letter": "D",
+    "raw": "Câu hỏi: Theo quy định của Bộ luật Dân sự, ai là người thừa kế khi không có di chúc?\nA. Con\nB. Vợ/chồng\nC. Cha mẹ\nD. Người không liên quan\nĐáp án đúng: D",
+    "answer": "Người không liên quan",
+    "context": "Vào thời điểm mở thừa kế, các phần tử dưới đây được nhận thừa kế"
+  },
+  {
+    "question": "Ai là người thừa kế khi cha mẹ chết?",
+    "choices": [
+      "Con đẻ",
+      "Con nuôi",
+      "Con riêng",
+      "Con riêng"
+    ],
+    "correct_letter": "A",
+    "raw": "Câu hỏi: Ai là người thừa kế khi cha mẹ chết?\nA. Con đẻ\nB. Con nuôi\nC. Con riêng\nD. Con riêng\nĐáp án đúng: A",
+    "answer": "Con đẻ",
+    "context": "+ Người thừa kế là người còn sống (hoặc đã thành thai trước khi người chia thừa kế chết, được sinh ra hơn 24 giờ) vào thời điểm mở thừa kế."
+  },
+  {
+    "question": "Công thức xác định thời gian sống của con người là:",
+    "choices": [
+      "Sinh - tử",
+      "Sinh - tử - khai sinh",
+      "Sinh - tử - khai sinh - tử",
+      "Sinh - tử - khai sinh - tử - khai tử"
+    ],
+    "correct_letter": "A",
+    "raw": "Câu hỏi: Công thức xác định thời gian sống của con người là:\nA. Sinh - tử\nB. Sinh - tử - khai sinh\nC. Sinh - tử - khai sinh - tử\nD. Sinh - tử - khai sinh - tử - khai tử\nĐáp án đúng: A",
+    "answer": "Sinh - tử",
+    "context": "[sinh ra hơn 24 giờ = có khai sinh khai tử]"
+  }
+]
